@@ -1,11 +1,11 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-11-30T15:09:42Z",
+  "generatedAt": "2026-12-03T03:37:44Z",
   "revision": "2026.03.21.1",
   "assetId": "6af7dd66a917d4b655d9822d1a0fddad",
   "assetType": "cheat-pack",
   "packFile": "delivery/packs/cheats/6a/6af7dd66a917d4b655d9822d1a0fddad.zip",
-  "packSha256": "sha256:dc17d62c105d3d982234d21a51f2bac1a072b98099ab463971589f13b4d8014c",
+  "packSha256": "sha256:4216178aac90759f478ff5080b9f82755c9fc7e6885119daa553672bae171b20",
   "relativePath": "delivery/packs/cheats/6a/6af7dd66a917d4b655d9822d1a0fddad.zip",
   "size": 8465635
 }
