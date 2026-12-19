@@ -3,7 +3,7 @@
   "channel": "stable",
   "schemaVersion": "1.0",
   "catalogRevision": "2026.03.21.1",
-  "generatedAt": "2026-12-19T04:32:57Z",
+  "generatedAt": "2026-12-19T04:36:31Z",
   "deliveryBaseUrl": "https://nekkk.github.io/mil-manager-delivery/",
   "thumbPackRevision": "2026.03.21.1",
   "thumbPackAssetId": "3886943c00c0f670dd7c500004e92550",
@@ -2842,7 +2842,6 @@
       "summaryEnUs": "Tradução e Dublagem da Brazilian Warriors em parceria com M.I.L. Traduções.",
       "packageVersion": "1.10",
       "contentTypes": [
-        "translation",
         "dub"
       ],
       "downloadUrl": "obf:v1:BR0YXR5bQU4KABVMXg8ZRAcOCUhaNhhFPw06HGZVZAAYBGJcNFxQHh8dQEkZORJSAR13BBUgaFwHBDlXHlsBLVVJXlI7DDcUSg",
@@ -5744,6 +5743,6 @@
       "size": 43697
     }
   ],
-  "thumbPackSha256": "sha256:c76c2f623a2e89c7fc9a64c3d0705501fe0b63415db1140d3b0d066f139f1a99",
+  "thumbPackSha256": "sha256:32a7261c27795653ddbb7210c4be615c1d5af7364bba81868c897d83f16809a4",
   "thumbPackSize": 4256379
 }
