@@ -3,7 +3,7 @@
   "channel": "stable",
   "schemaVersion": "1.0",
   "catalogRevision": "2026.03.21.1",
-  "generatedAt": "2026-12-18T10:26:39Z",
+  "generatedAt": "2026-12-19T03:47:53Z",
   "deliveryBaseUrl": "https://nekkk.github.io/mil-manager-delivery/",
   "thumbPackRevision": "2026.03.21.1",
   "thumbPackAssetId": "3886943c00c0f670dd7c500004e92550",
@@ -2607,6 +2607,41 @@
       "variants": [],
       "assetType": "translation-package",
       "assetId": "9eaad6d0ab9f40e0a369103260ecc1f0"
+    },
+    {
+      "author": "Brazilian Warriors",
+      "detailsUrl": "https://miltraducoes.com/",
+      "language": "pt-BR",
+      "id": "ni-no-kuni-2-mil-brazilian-warriors",
+      "section": "translations",
+      "titleId": "0100BE7013E06000",
+      "name": "Ni no Kuni II Revenant Kingdom PRINCE'S EDITION",
+      "introPtBr": "Junte-se ao jovem rei, Evan, em sua épica missão para fundar um novo reino e salvar seu mundo. A Prince's Edition inclui o jogo completo e todos os DLCs.",
+      "introEnUs": "Join the young king, Evan, as he sets out on an epic quest to found a new kingdom and save his world. The Prince's Edition includes the full game and all DLCs.",
+      "summary": "Tradução e Dublagem da Brazilian Warriors em parceria com M.I.L. Traduções.",
+      "summaryPtBr": "Tradução e Dublagem da Brazilian Warriors em parceria com M.I.L. Traduções.",
+      "summaryEnUs": "Tradução e Dublagem da Brazilian Warriors em parceria com M.I.L. Traduções.",
+      "packageVersion": "1.10",
+      "contentTypes": [
+        "translation",
+        "dub"
+      ],
+      "downloadUrl": "obf:v1:BR0YXR5bQU4KABVMXg8ZRAcOCUhaNhhFPw06HGZVZAAYBGJcNFxQHh8dQEkZORJSAR13BBUgaFwHBDlXHlsBLVVJXlI7DDcUSg",
+      "installTarget": "sd-root",
+      "coverUrl": "https://img-eshop.cdn.nintendo.net/i/9a440defc3209ec2afc55e3810879833ccd7eedd29c5072d067928114a9582b6.jpg",
+      "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/ni-no-kuni-2-mil-brazilian-warriors.png",
+      "compatibility": {
+        "exactGameVersions": [
+          "1.10"
+        ]
+      },
+      "featured": false,
+      "variants": [],
+      "tags": [],
+      "iconUrl": "https://img-eshop.cdn.nintendo.net/i/344b6e99120a3dcc7e6ff7ecad98d5b4f68be15b4ecfc7d387a4bb110936b06c.jpg",
+      "intro": "Junte-se ao jovem rei, Evan, em sua épica missão para fundar um novo reino e salvar seu mundo. A Prince's Edition inclui o jogo completo e todos os DLCs.",
+      "assetType": "translation-package",
+      "assetId": "fc416fde4a7554fd993ad1175a4e1999"
     },
     {
       "author": "Delson",
@@ -5253,6 +5288,6 @@
       "assetId": "501d0d5bc09278b0212e9e6610318abc"
     }
   ],
-  "thumbPackSha256": "sha256:adc1cb4d21bb7abbd3face15368e406303cd7f82f3c615e28605701d0f671280",
-  "thumbPackSize": 4230685
+  "thumbPackSha256": "sha256:236f2fe7d30a70d355374f7bd40afa50e832204fffa4894671a26de3d321d657",
+  "thumbPackSize": 4256266
 }
