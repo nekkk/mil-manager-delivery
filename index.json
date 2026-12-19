@@ -3,7 +3,7 @@
   "channel": "stable",
   "schemaVersion": "1.0",
   "catalogRevision": "2026.03.21.1",
-  "generatedAt": "2026-12-19T04:36:31Z",
+  "generatedAt": "2026-12-19T06:00:22Z",
   "deliveryBaseUrl": "https://nekkk.github.io/mil-manager-delivery/",
   "thumbPackRevision": "2026.03.21.1",
   "thumbPackAssetId": "3886943c00c0f670dd7c500004e92550",
@@ -2846,7 +2846,7 @@
       ],
       "downloadUrl": "obf:v1:BR0YXR5bQU4KABVMXg8ZRAcOCUhaNhhFPw06HGZVZAAYBGJcNFxQHh8dQEkZORJSAR13BBUgaFwHBDlXHlsBLVVJXlI7DDcUSg",
       "installTarget": "sd-root",
-      "coverUrl": "https://img-eshop.cdn.nintendo.net/i/9a440defc3209ec2afc55e3810879833ccd7eedd29c5072d067928114a9582b6.jpg",
+      "coverUrl": "https://img-eshop.cdn.nintendo.net/i/b51cf18de7eb20a842d77823c4e0778c4ef51b0f362094cca756752498110a25.jpg",
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/ni-no-kuni-2-mil-brazilian-warriors.png",
       "compatibility": {
         "exactGameVersions": [
@@ -5743,6 +5743,6 @@
       "size": 43697
     }
   ],
-  "thumbPackSha256": "sha256:32a7261c27795653ddbb7210c4be615c1d5af7364bba81868c897d83f16809a4",
-  "thumbPackSize": 4256379
+  "thumbPackSha256": "sha256:3722c3c7a7998d641b55d11f7e7341a2d679f2e06fcf3148400b8993afb5b0c1",
+  "thumbPackSize": 4261154
 }
