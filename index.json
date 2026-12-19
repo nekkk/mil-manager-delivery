@@ -3,7 +3,7 @@
   "channel": "stable",
   "schemaVersion": "1.0",
   "catalogRevision": "2026.03.21.1",
-  "generatedAt": "2026-12-19T17:03:39Z",
+  "generatedAt": "2026-12-19T20:17:43Z",
   "deliveryBaseUrl": "https://nekkk.github.io/mil-manager-delivery/",
   "thumbPackRevision": "2026.03.21.1",
   "thumbPackAssetId": "3886943c00c0f670dd7c500004e92550",
@@ -1759,6 +1759,40 @@
       "assetType": "translation-package",
       "assetId": "6077223a43037e441cf4e36d875021bd",
       "size": 13646667
+    },
+    {
+      "author": "Nemesis Fandub, Godoy e Krisp",
+      "detailsUrl": "https://www.miltraducoes.com/post/port-pt-br-grand-theft-auto-san-andreas-the-definitive-edition",
+      "language": "pt-BR",
+      "id": "gta-san-andreas-the-definitive-edition-mil-nemesis-fandub-godoy-e-krisp",
+      "section": "translations",
+      "titleId": "010065A014024000",
+      "name": "Grand Theft Auto: San Andreas – The Definitive Edition",
+      "packageVersion": "1.0.8",
+      "contentTypes": [
+        "dub"
+      ],
+      "downloadUrl": "obf:v1:BR0YXR5bQU4KABVMXg8ZRAcOCUhaOlx0KjAhOXRVdSgBIGY1DDYnVzdLdQZMLQcXMTBUET1dGQU0PxpMRVMiXFh_FQYqO1QkRg",
+      "installTarget": "sd-root",
+      "coverUrl": "https://img-eshop.cdn.nintendo.net/i/c8859fcaf497dc56f0841949f02cf689642bff797130cf2e8e510400f29f81c1.jpg",
+      "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/gta-san-andreas-the-definitive-edition-mil-nemesis-fandub-godoy-e-krisp.png",
+      "featured": false,
+      "variants": [],
+      "addedAt": "2026-12-19",
+      "updatedAt": "2026-12-19",
+      "summary": "",
+      "tags": [],
+      "iconUrl": "https://img-eshop.cdn.nintendo.net/i/399bd3a4f656457bb63e921378eb701908298c8f2b2ad3193c437c206da97681.jpg",
+      "introPtBr": "",
+      "introEnUs": "",
+      "intro": "",
+      "summaryPtBr": "",
+      "summaryEnUs": "",
+      "cardUrl": "https://nekkk.github.io/mil-manager-delivery/cards/gta-san-andreas-the-definitive-edition-mil-nemesis-fandub-godoy-e-krisp.jpg",
+      "compatibility": {},
+      "assetType": "translation-package",
+      "assetId": "c5aa219ed92e5d569a1b474e008465a7",
+      "size": 1034731073
     },
     {
       "author": "Leandro CIC",
@@ -5895,6 +5929,6 @@
       "size": 43697
     }
   ],
-  "thumbPackSha256": "sha256:396862f21907f8b7c7614109121763dca2600a1a37e3b553b3f0b0b51f436ebf",
-  "thumbPackSize": 4261154
+  "thumbPackSha256": "sha256:8d7782f49feadb2afb76d610974d5528a9aa0cffa3b81f90636ac592b7d80bfa",
+  "thumbPackSize": 4276677
 }
