@@ -3,7 +3,7 @@
   "channel": "stable",
   "schemaVersion": "1.0",
   "catalogRevision": "2026.03.21.1",
-  "generatedAt": "2026-12-19T03:54:58Z",
+  "generatedAt": "2026-12-19T03:57:08Z",
   "deliveryBaseUrl": "https://nekkk.github.io/mil-manager-delivery/",
   "thumbPackRevision": "2026.03.21.1",
   "thumbPackAssetId": "3886943c00c0f670dd7c500004e92550",
@@ -2610,7 +2610,7 @@
     },
     {
       "author": "Brazilian Warriors",
-      "detailsUrl": "https://miltraducoes.com/",
+      "detailsUrl": "https://www.miltraducoes.com/post/port-pt-br-ni-no-kuni-ii-revenant-kingdom-prince-s-edition",
       "language": "pt-BR",
       "id": "ni-no-kuni-2-mil-brazilian-warriors",
       "section": "translations",
@@ -5288,6 +5288,6 @@
       "assetId": "501d0d5bc09278b0212e9e6610318abc"
     }
   ],
-  "thumbPackSha256": "sha256:3a991dcde068fb58f0dc4a10043799cc05216266eece53c04d099b0146c582f6",
-  "thumbPackSize": 4256266
+  "thumbPackSha256": "sha256:f87ebb50b71246cbf2b2ba97561540edc148f16b1749802fcc98cbdb56f7155a",
+  "thumbPackSize": 4256379
 }
