@@ -3,7 +3,7 @@
   "channel": "stable",
   "schemaVersion": "1.0",
   "catalogRevision": "2026.03.21.1",
-  "generatedAt": "2026-12-19T03:47:53Z",
+  "generatedAt": "2026-12-19T03:50:07Z",
   "deliveryBaseUrl": "https://nekkk.github.io/mil-manager-delivery/",
   "thumbPackRevision": "2026.03.21.1",
   "thumbPackAssetId": "3886943c00c0f670dd7c500004e92550",
@@ -118,7 +118,7 @@
       "language": "pt-BR",
       "id": "112-operator-ptbr",
       "section": "translations",
-      "titleId": "0100D82015774000",
+      "titleId": "0100BE7013E06000",
       "name": "112 Operator",
       "introPtBr": "Gerencie serviços de emergência em qualquer cidade do mundo!",
       "introEnUs": "Manage emergency services in any city in the world!",
@@ -134,12 +134,12 @@
       "featured": false,
       "variants": [],
       "tags": [],
-      "iconUrl": "https://img-eshop.cdn.nintendo.net/i/7ac2445014badc66a58d632d44734ffaa405131687c8a9472e910800433119de.jpg",
+      "iconUrl": "https://img-eshop.cdn.nintendo.net/i/344b6e99120a3dcc7e6ff7ecad98d5b4f68be15b4ecfc7d387a4bb110936b06c.jpg",
       "installTarget": "",
       "intro": "Gerencie serviços de emergência em qualquer cidade do mundo!",
       "compatibility": {},
       "assetType": "translation-package",
-      "assetId": "aa95ba45c88023d83c34a81e6778e5cd"
+      "assetId": "134daaaf5df93841624c6e3f6a58e4f2"
     },
     {
       "author": "MIL",
@@ -5288,6 +5288,6 @@
       "assetId": "501d0d5bc09278b0212e9e6610318abc"
     }
   ],
-  "thumbPackSha256": "sha256:236f2fe7d30a70d355374f7bd40afa50e832204fffa4894671a26de3d321d657",
-  "thumbPackSize": 4256266
+  "thumbPackSha256": "sha256:ff10abc564ea538398bac34d69565b5faad94ab2580022f08d5415581cae1389",
+  "thumbPackSize": 4256379
 }
