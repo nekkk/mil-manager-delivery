@@ -3,7 +3,7 @@
   "channel": "stable",
   "schemaVersion": "1.0",
   "catalogRevision": "2026.03.21.1",
-  "generatedAt": "2026-12-19T03:57:08Z",
+  "generatedAt": "2026-12-19T04:32:57Z",
   "deliveryBaseUrl": "https://nekkk.github.io/mil-manager-delivery/",
   "thumbPackRevision": "2026.03.21.1",
   "thumbPackAssetId": "3886943c00c0f670dd7c500004e92550",
@@ -42,11 +42,14 @@
       },
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-04",
+      "updatedAt": "2026-04-04",
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/55e0720b1a064e28b5df173d30b343ecd91287dc86942f833ffbf979a7a66ec9.jpg",
       "installTarget": "",
       "intro": "Corra com Mario e seus amigos a qualquer hora, em qualquer lugar!",
       "assetType": "mod-package",
-      "assetId": "7fe1511723e338da0e7180aa858ce5f1"
+      "assetId": "7fe1511723e338da0e7180aa858ce5f1",
+      "size": 5187586793
     },
     {
       "author": "Junior Passos",
@@ -72,13 +75,16 @@
       },
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-04",
       "tags": [],
       "installTarget": "",
       "introPtBr": "",
       "introEnUs": "",
       "intro": "",
       "assetType": "mod-package",
-      "assetId": "10ee0b8d5c1e68cbf9d0fa42cc760299"
+      "assetId": "10ee0b8d5c1e68cbf9d0fa42cc760299",
+      "size": 154296218
     },
     {
       "author": "Junior Passos",
@@ -104,13 +110,16 @@
       },
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-04",
       "tags": [],
       "installTarget": "",
       "introPtBr": "",
       "introEnUs": "",
       "intro": "",
       "assetType": "mod-package",
-      "assetId": "797fc460b2492ea3a61230c6d8f97d0f"
+      "assetId": "797fc460b2492ea3a61230c6d8f97d0f",
+      "size": 154296218
     },
     {
       "author": "MIL",
@@ -133,13 +142,16 @@
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/112-operator-ptbr.png",
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-12-19",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/7ac2445014badc66a58d632d44734ffaa405131687c8a9472e910800433119de.jpg",
       "installTarget": "",
       "intro": "Gerencie serviços de emergência em qualquer cidade do mundo!",
       "compatibility": {},
       "assetType": "translation-package",
-      "assetId": "aa95ba45c88023d83c34a81e6778e5cd"
+      "assetId": "aa95ba45c88023d83c34a81e6778e5cd",
+      "size": 1667402592
     },
     {
       "author": "MIL",
@@ -168,12 +180,15 @@
       },
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-05",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/bdd96a9eea2744b8343e7ab8778fb4d3689f4b5709472e4c7155c853336cbac4.jpg",
       "installTarget": "",
       "intro": "Ahoy!",
       "assetType": "translation-package",
-      "assetId": "75c766396519169a66f53ce5a96e5cc1"
+      "assetId": "75c766396519169a66f53ce5a96e5cc1",
+      "size": 3643322
     },
     {
       "author": "MIL",
@@ -202,12 +217,15 @@
       },
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-05",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/883a83db3682c7a1562f2f230ace3e5cf8fc585e1c006f050c1ae67101a9f7a6.jpg",
       "installTarget": "",
       "intro": "Mistério, supense, morte...",
       "assetType": "translation-package",
-      "assetId": "ecb074c064df08ba985c63866f009415"
+      "assetId": "ecb074c064df08ba985c63866f009415",
+      "size": 246398
     },
     {
       "author": "MIL",
@@ -236,12 +254,15 @@
       },
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-05",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/c1c516df4b63975427db096ff51e3a3f996bd4345f7020f0231af4189aedc1bf.jpg",
       "installTarget": "",
       "intro": "Descubra and Roger, uma experiência narrativa e de quebra-cabeças profunda e comovente.",
       "assetType": "translation-package",
-      "assetId": "5e7ebba5c46db9871e7a8bef0fbbae85"
+      "assetId": "5e7ebba5c46db9871e7a8bef0fbbae85",
+      "size": 103061
     },
     {
       "author": "MIL",
@@ -270,12 +291,15 @@
       },
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-05",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/3de9323f360ee8f4d86ce5bc6d206de34af72517b1af28823a6219da2011da7d.jpg",
       "installTarget": "",
       "intro": "Restaure uma cabana em ruínas, cultive safras, cuide de criaturas excêntricas e desvende segredos mágicos para quebrar a maldição.",
       "assetType": "translation-package",
-      "assetId": "f11a1d29a9cb09861a54b62f36100e60"
+      "assetId": "f11a1d29a9cb09861a54b62f36100e60",
+      "size": 18204889
     },
     {
       "author": "MIL",
@@ -304,12 +328,15 @@
       },
       "featured": true,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-05",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/29bfec6bb0c5ac78fd18b504daa32d704c6706e597478c8d4d48532049dcb72b.jpg",
       "installTarget": "",
       "intro": "Bakeru é um jogo de ação e aventura para Nintendo Switch que mistura exploração, resolução de quebra-cabeças e combate em um mundo vibrante e colorido. O jogador enfrenta inimigos e desafios enquanto explora ambientes e descobre segredos ocultos. Com gráficos envolventes, combate dinâmico e narrativa cativante, é a escolha perfeita para uma aventura emocionante.",
       "assetType": "translation-package",
-      "assetId": "1674e9d974d819dbb92ea0b5a828a96b"
+      "assetId": "1674e9d974d819dbb92ea0b5a828a96b",
+      "size": 22286324
     },
     {
       "author": "João Vinicius",
@@ -332,13 +359,16 @@
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/baldurs-gate-1-2-joaovinicius.png",
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-05",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/63f6f4e5e71b738d06e7c37de7b66ecf197fb3ddabaf742b4697c389229c0cf8.jpg",
       "installTarget": "",
       "intro": "Port da tradução + novos menus traduzidos\nO bundle que reúne Baldur’s Gate: Enhanced Edition 1 e 2 e funciona de uma forma interessante: ele combina as versões de PC dos dois jogos e adiciona uma interface e comandos adaptados para jogar no controle que sobrepoe a interface original.",
       "compatibility": {},
       "assetType": "translation-package",
-      "assetId": "eb12c08c75fbcea39a627ecb0bbe101a"
+      "assetId": "eb12c08c75fbcea39a627ecb0bbe101a",
+      "size": 3840663
     },
     {
       "author": "MIL",
@@ -367,12 +397,15 @@
       },
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-05",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/b9ce8a25b8d73be4fa73db96ca18bb8c98d5d0ee3928a1729a24e18a413fc068.jpg",
       "installTarget": "",
       "intro": "Banchou Tactics é um RPG tático inspirado em jogos clássicos de estratégia.",
       "assetType": "translation-package",
-      "assetId": "3ac667074c2788dec925b8bbc6ce1537"
+      "assetId": "3ac667074c2788dec925b8bbc6ce1537",
+      "size": 751131843
     },
     {
       "author": "MIL",
@@ -401,12 +434,15 @@
       },
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-05",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/3b8bd632bad71d88cfbc5008fd1f5c2a1f8ae1b16d30a65597ddb3cb9475708f.jpg",
       "installTarget": "",
       "intro": "Uma aventura narrativa relaxante inspirada em filmes do Studio Ghibli.",
       "assetType": "translation-package",
-      "assetId": "7713c983bd84c7156b44ddf14fc3a2d4"
+      "assetId": "7713c983bd84c7156b44ddf14fc3a2d4",
+      "size": 32403950
     },
     {
       "author": "MIL",
@@ -429,13 +465,16 @@
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/ben-10-2017-ptbr.png",
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-05",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/6b51fca34ed24baad267b9fb767b17f6d7f2fb6732cb4d86b4d082c9136748d6.jpg",
       "installTarget": "",
       "intro": "Comande o seu herói favorito!",
       "compatibility": {},
       "assetType": "translation-package",
-      "assetId": "f0db0568182b1275f5e5608a97b53210"
+      "assetId": "f0db0568182b1275f5e5608a97b53210",
+      "size": 6565505
     },
     {
       "author": "Mc Fly",
@@ -458,13 +497,16 @@
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/big-brain-academy-mcfly.png",
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-05",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/192bfaed63623820d17c3ced894b4e5ac57d17e39b1880653b7bd12ae441178a.jpg",
       "installTarget": "",
       "intro": "É um jogo de treinamento cerebral para Nintendo Switch.",
       "compatibility": {},
       "assetType": "translation-package",
-      "assetId": "d51567892493292013e66b6a8f8f4aec"
+      "assetId": "d51567892493292013e66b6a8f8f4aec",
+      "size": 994831
     },
     {
       "author": "MIL",
@@ -493,12 +535,15 @@
       },
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-05",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/d565604db5c1d413991ca8504844ec4281aa255eec0a685cc9170480a9a57673.jpg",
       "installTarget": "",
       "intro": "Ideal para fãs de desafios e exploração profunda.",
       "assetType": "translation-package",
-      "assetId": "c4ac6b143be89273fc21e2c4c9470ef8"
+      "assetId": "c4ac6b143be89273fc21e2c4c9470ef8",
+      "size": 72352
     },
     {
       "author": "MIL",
@@ -527,12 +572,15 @@
       },
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-05",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/f0a95f21a92c435db12cf786ff28e11e7f63ec8a52ea2b8d19578caf2712ce95.jpg",
       "installTarget": "",
       "intro": "Um jogo de ação e plataforma com estilo western e personagens insetoides.",
       "assetType": "translation-package",
-      "assetId": "6c4dfd553e4bdb5e485a461ad5e90455"
+      "assetId": "6c4dfd553e4bdb5e485a461ad5e90455",
+      "size": 238516986
     },
     {
       "author": "MIL",
@@ -598,6 +646,8 @@
         }
       ],
       "featured": false,
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-05",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/f2c6726ae1b79b0e63e602db512c2cbeb5375bac102182ebfc8e10b388af6b05.jpg",
       "installTarget": "",
@@ -633,12 +683,15 @@
       },
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-05",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/eed91f1c578b6de3a69ba6567a311d6c497455d8efb8e1768bd6c62333e4eab6.jpg",
       "installTarget": "",
       "intro": "Responsável pela Port: Lucas Miau e TicoDoido Romhacking e Ferramentas. \nCréditos à tradução original Tribo-Gamer atualização, Revisão 2025 por HeitorSpectre.",
       "assetType": "translation-package",
-      "assetId": "6f9c5b0cba05ed05e0ff26c480d14b11"
+      "assetId": "6f9c5b0cba05ed05e0ff26c480d14b11",
+      "size": 1226037
     },
     {
       "author": "MIL",
@@ -662,6 +715,8 @@
       },
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-05",
       "summary": "",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/556b284627822303c8667a3f3e3371191748df3e1613652035a0f2cae20825e8.jpg",
@@ -670,7 +725,8 @@
       "summaryPtBr": "",
       "summaryEnUs": "",
       "assetType": "translation-package",
-      "assetId": "0296317d7fbdb3f2f14d086f200b0b0d"
+      "assetId": "0296317d7fbdb3f2f14d086f200b0b0d",
+      "size": 24015748
     },
     {
       "author": "MIL",
@@ -690,6 +746,8 @@
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/bubsy-paws-on-fire-ptbr.png",
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-05",
       "summary": "",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/d755bedfe29834cc27e19dba8d9473009353539d73b0733367993f6cdcc26a47.jpg",
@@ -699,7 +757,8 @@
       "summaryEnUs": "",
       "compatibility": {},
       "assetType": "translation-package",
-      "assetId": "4bacc8b06d32b11392c41f03562554a7"
+      "assetId": "4bacc8b06d32b11392c41f03562554a7",
+      "size": 2261341
     },
     {
       "author": "MIL",
@@ -719,6 +778,8 @@
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/bullet-rodeo-ptbr.png",
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-05",
       "summary": "",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/dcf16fec4b737918bdfed26cbb80c9457b69bdad95cd4cc6a336bcca465098f7.jpg",
@@ -728,7 +789,8 @@
       "summaryEnUs": "",
       "compatibility": {},
       "assetType": "translation-package",
-      "assetId": "d17de7de5c23ac847164bc9f9dc84cc4"
+      "assetId": "d17de7de5c23ac847164bc9f9dc84cc4",
+      "size": 1575570
     },
     {
       "author": "MIL",
@@ -748,6 +810,8 @@
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/capes-ptbr.png",
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-05",
       "summary": "",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/8d0bf38fa78e04e05f8e8f3e430a37b2aab3a1ebcbc732e998d96a7a62eaf3fd.jpg",
@@ -757,7 +821,8 @@
       "summaryEnUs": "",
       "compatibility": {},
       "assetType": "translation-package",
-      "assetId": "d1d4ad32eba2fc9394c60ff68379f095"
+      "assetId": "d1d4ad32eba2fc9394c60ff68379f095",
+      "size": 33388014
     },
     {
       "author": "MIL",
@@ -780,13 +845,16 @@
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/clubhouse-games-51-worldwide-classics-ptbr.png",
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-05",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/0cd1e319225b46271de1a164d30bb4a3ee63048c65141b3f33960c51a6a0a4a8.jpg",
       "installTarget": "",
       "intro": "Coleção com 51 jogos clássicos de tabuleiro, cartas e esportes. Jogue sozinho ou com amigos. Inclui xadrez, pôquer, damas, boliche e mais. Controles simples, tutorial para cada jogo. Diversão infinita.",
       "compatibility": {},
       "assetType": "translation-package",
-      "assetId": "a200ed3867ec8d46fe2df193e2af52bf"
+      "assetId": "a200ed3867ec8d46fe2df193e2af52bf",
+      "size": 4112574
     },
     {
       "author": "MIL",
@@ -812,6 +880,8 @@
       },
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-05",
       "summary": "",
       "tags": [],
       "installTarget": "",
@@ -819,7 +889,8 @@
       "summaryPtBr": "",
       "summaryEnUs": "",
       "assetType": "translation-package",
-      "assetId": "a337f1ece853409752d09d5682c97c94"
+      "assetId": "a337f1ece853409752d09d5682c97c94",
+      "size": 555850
     },
     {
       "author": "Ripman",
@@ -849,12 +920,15 @@
       },
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-05",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/bc42b14fa7b3ce649bcfc18167851b1913daf1187f00c2af96ea9ee569b66d6b.jpg",
       "installTarget": "",
       "intro": "CRÉDITOS:\nTraduzido por: Maya Ooue (Grupo Tea Party Project)\nRevisado por: Arzthur, Ashiri, DJ, Edu, Johnzinzzz, Lua, Lauz, Lien, Ori e Fepulo.\nVERSÃO STEAM/GOG > https://teaparty-corpseparty2021.carrd.co/",
       "assetType": "translation-package",
-      "assetId": "43edf435affd3686a95cd5befe651024"
+      "assetId": "43edf435affd3686a95cd5befe651024",
+      "size": 156924881
     },
     {
       "author": "Ripman",
@@ -883,12 +957,15 @@
       },
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-05",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/0c084f949be8d16d5f327d5da3f1c1f04d036d34dfe802d3bba9475d922149c7.jpg",
       "installTarget": "",
       "intro": "CRÉDITOS:\nDenisu (Zero Corpse) / Maya (Tea Party Project)\nVersão Steam/GOG > https://www.zerocorpse.com.br/2022/02/patch-de-traducao-corpse-party-blood.html\nÙltima Atualização da Tradução: Versão 0.3 (06/02)\nPORT PARA SWITCH:\nripman\nAGRADECIMENTO ESPECIAL:\neviltrainer (suas dicas foram essenciais para a conversão do vídeo funcionar no jogo)\nJosekenshin Traducciones (pela tradução do jogo para o espanhol e pela correção da fonte fallback)",
       "assetType": "translation-package",
-      "assetId": "558be6bf10529bdca0bd9f4b1e42cb46"
+      "assetId": "558be6bf10529bdca0bd9f4b1e42cb46",
+      "size": 417952422
     },
     {
       "author": "MIL",
@@ -906,6 +983,8 @@
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/deliver-us-the-moon-ptbr.png",
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-05",
       "summary": "",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/aca5e3a67b1e3d09fd7f2801534f46f1a1a0a91f132c614be609ddfb3dad8a37.jpg",
@@ -917,7 +996,8 @@
       "summaryEnUs": "",
       "compatibility": {},
       "assetType": "translation-package",
-      "assetId": "62db2203838f8ec89f8b101011065f75"
+      "assetId": "62db2203838f8ec89f8b101011065f75",
+      "size": 17081283
     },
     {
       "author": "Teiarruma",
@@ -943,6 +1023,8 @@
       },
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-05",
       "summary": "",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/da523e5edda2c5886b781697e2b92deb0013c819d70306caf368c2bb6d836527.jpg",
@@ -951,7 +1033,8 @@
       "summaryPtBr": "",
       "summaryEnUs": "",
       "assetType": "translation-package",
-      "assetId": "84eb5adb2c5496f701aa81dc721c8fa7"
+      "assetId": "84eb5adb2c5496f701aa81dc721c8fa7",
+      "size": 250859037
     },
     {
       "author": "MIL",
@@ -1010,6 +1093,8 @@
         }
       ],
       "featured": false,
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-05",
       "summary": "",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/0c2dcd3b4bbad7955012872cb58a8f0b0612d17bc0fbb9d6b7ca6416696c2551.jpg",
@@ -1046,6 +1131,8 @@
       },
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-04",
       "summary": "",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/ba04a52062fc29a9b9a771921f79a09daf70794ae8c1ab7085a96578ba19d61a.jpg",
@@ -1054,7 +1141,8 @@
       "summaryPtBr": "",
       "summaryEnUs": "",
       "assetType": "translation-package",
-      "assetId": "3485566278b7fce826f39494f89642f4"
+      "assetId": "3485566278b7fce826f39494f89642f4",
+      "size": 58761491
     },
     {
       "author": "Ripman",
@@ -1078,6 +1166,8 @@
       },
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-04",
       "summary": "",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/545afcd80448e469ac96cc2a401a3493cb20d70fd27db2a555fa6918a7a1b2d2.jpg",
@@ -1088,7 +1178,8 @@
       "summaryPtBr": "",
       "summaryEnUs": "",
       "assetType": "translation-package",
-      "assetId": "d12d3e9961821225898029cc822f1592"
+      "assetId": "d12d3e9961821225898029cc822f1592",
+      "size": 45412742
     },
     {
       "author": "MIL",
@@ -1108,6 +1199,8 @@
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/donkey-kong-country-returns-hd-ptbr.png",
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-05",
       "summary": "",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/e0332f20d185ac7d8aa13a6f508c8483f44d11e2a7173f77759f7e52cacfd1f3.jpg",
@@ -1117,7 +1210,8 @@
       "summaryEnUs": "",
       "compatibility": {},
       "assetType": "translation-package",
-      "assetId": "3f75f424ce4d3f165d9db173fb582245"
+      "assetId": "3f75f424ce4d3f165d9db173fb582245",
+      "size": 8646712
     },
     {
       "author": "MIL",
@@ -1135,6 +1229,8 @@
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/doom-3-ptbr.png",
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-05",
       "summary": "",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/fb2947fb7e2b19b6419627807327b6ba120971291728442b442107664b0c9620.jpg",
@@ -1146,7 +1242,8 @@
       "summaryEnUs": "",
       "compatibility": {},
       "assetType": "translation-package",
-      "assetId": "a6a5619071eff710ac10529cc0d6eee3"
+      "assetId": "a6a5619071eff710ac10529cc0d6eee3",
+      "size": 158929
     },
     {
       "author": "MIL",
@@ -1166,6 +1263,8 @@
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/drova-forsaken-kin-ptbr.png",
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-05",
       "summary": "",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/95012faed2ebfccbb4f8ca1f326f8e5b4013cf119ca99bbe0a61fb698f043ef1.jpg",
@@ -1175,7 +1274,8 @@
       "summaryEnUs": "",
       "compatibility": {},
       "assetType": "translation-package",
-      "assetId": "393a01f4ee28e86735739e5681e94ce9"
+      "assetId": "393a01f4ee28e86735739e5681e94ce9",
+      "size": 825043
     },
     {
       "author": "Delson",
@@ -1195,6 +1295,8 @@
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/duck-detective-secret-salami-delson.png",
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-05",
       "summary": "",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/c6b099d7e96560c126a79ca2ea00897513ba40b908f81aa534ed1aff3e009c08.jpg",
@@ -1204,7 +1306,8 @@
       "summaryEnUs": "",
       "compatibility": {},
       "assetType": "translation-package",
-      "assetId": "d1c2dde98b7b8cd1fc2c60a89c4d2180"
+      "assetId": "d1c2dde98b7b8cd1fc2c60a89c4d2180",
+      "size": 3167701
     },
     {
       "author": "Delson",
@@ -1224,6 +1327,8 @@
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/duck-detective-ghost-of-glamping-delson.png",
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-05",
       "summary": "",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/2f9c0b2e2588532c923f1588d1fe977b3ec278fe1ac197650e3c9514aabb6b30.jpg",
@@ -1233,7 +1338,8 @@
       "summaryEnUs": "",
       "compatibility": {},
       "assetType": "translation-package",
-      "assetId": "744cb459801dd6a525f3749d30a67805"
+      "assetId": "744cb459801dd6a525f3749d30a67805",
+      "size": 30192132
     },
     {
       "author": "Pedro Amaral",
@@ -1247,6 +1353,8 @@
       "contentTypes": [
         "translation"
       ],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -1262,7 +1370,8 @@
       "compatibility": {},
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "d321e4a91a74f5955338f64b7d44d1e8"
+      "assetId": "d321e4a91a74f5955338f64b7d44d1e8",
+      "size": 5419752
     },
     {
       "author": "Lucaz Andrade \"BIG BOSS\" Andrade",
@@ -1294,11 +1403,14 @@
       },
       "featured": true,
       "variants": [],
+      "addedAt": "2026-03-25",
+      "updatedAt": "2026-04-05",
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/741e12579bd7f31d7573565156635d345c0b521dd0c8bd04263e9f24f4580dfd.jpg",
       "installTarget": "",
       "intro": "Mergulhe em um mundo deslumbrante pintado à mão em uma busca por sua verdadeira identidade. Como o misterioso guerreiro Dust, sua jornada cheia de ação o levará de clareiras pacíficas a picos de montanhas cobertos de neve e além.",
       "assetType": "translation-package",
-      "assetId": "eda965ba957cc5daaf412c05ada0957c"
+      "assetId": "eda965ba957cc5daaf412c05ada0957c",
+      "size": 14253484
     },
     {
       "author": "MIL",
@@ -1312,6 +1424,8 @@
       "contentTypes": [
         "translation"
       ],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -1327,7 +1441,8 @@
       "compatibility": {},
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "0bf300366733f5d35ae974d9614e38fa"
+      "assetId": "0bf300366733f5d35ae974d9614e38fa",
+      "size": 735724
     },
     {
       "author": "MIL",
@@ -1341,6 +1456,8 @@
       "contentTypes": [
         "translation"
       ],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -1356,7 +1473,8 @@
       "compatibility": {},
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "3c5f691103259564aa9455b8a58a9ea8"
+      "assetId": "3c5f691103259564aa9455b8a58a9ea8",
+      "size": 28714790
     },
     {
       "author": "MIL",
@@ -1370,6 +1488,8 @@
       "contentTypes": [
         "translation"
       ],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -1385,7 +1505,8 @@
       "compatibility": {},
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "1aef777520bed1a98006ad68689a42eb"
+      "assetId": "1aef777520bed1a98006ad68689a42eb",
+      "size": 1815930
     },
     {
       "author": "MIL",
@@ -1405,6 +1526,8 @@
           "1.2.12"
         ]
       },
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -1419,7 +1542,8 @@
       "summaryEnUs": "",
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "4a9762bf8c487862a7a79a8d28a50cd0"
+      "assetId": "4a9762bf8c487862a7a79a8d28a50cd0",
+      "size": 27549592
     },
     {
       "author": "MIL",
@@ -1433,6 +1557,8 @@
       "contentTypes": [
         "translation"
       ],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -1448,7 +1574,8 @@
       "compatibility": {},
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "09bf026ac84247b4c339a094e2d39903"
+      "assetId": "09bf026ac84247b4c339a094e2d39903",
+      "size": 47824271
     },
     {
       "author": "MIL",
@@ -1468,6 +1595,8 @@
           "1.1.2"
         ]
       },
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -1482,7 +1611,8 @@
       "summaryEnUs": "",
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "7b170a6c9c08691346f982fab4a56a01"
+      "assetId": "7b170a6c9c08691346f982fab4a56a01",
+      "size": 213676
     },
     {
       "author": "Gamelab",
@@ -1496,6 +1626,8 @@
       "contentTypes": [
         "translation"
       ],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -1511,7 +1643,8 @@
       "compatibility": {},
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "4432d20d278305930679ad0a31def0f7"
+      "assetId": "4432d20d278305930679ad0a31def0f7",
+      "size": 1407505097
     },
     {
       "author": "MIL",
@@ -1525,6 +1658,8 @@
       "contentTypes": [
         "translation"
       ],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -1540,7 +1675,8 @@
       "compatibility": {},
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "6abf450471c57c9c69d6e0d0ab87d4d3"
+      "assetId": "6abf450471c57c9c69d6e0d0ab87d4d3",
+      "size": 20999865
     },
     {
       "author": "MIL",
@@ -1560,6 +1696,8 @@
           "1.0.7.0"
         ]
       },
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -1574,7 +1712,8 @@
       "summaryEnUs": "",
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "6077223a43037e441cf4e36d875021bd"
+      "assetId": "6077223a43037e441cf4e36d875021bd",
+      "size": 13646667
     },
     {
       "author": "Leandro CIC",
@@ -1588,6 +1727,8 @@
       "contentTypes": [
         "translation"
       ],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -1603,7 +1744,8 @@
       "compatibility": {},
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "792a2961235a81216aefee5dc3cf9e5f"
+      "assetId": "792a2961235a81216aefee5dc3cf9e5f",
+      "size": 18534808
     },
     {
       "author": "Joaohrs2",
@@ -1617,6 +1759,8 @@
       "contentTypes": [
         "translation"
       ],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -1632,7 +1776,8 @@
       "compatibility": {},
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "1a0d01dc733bce9cf2e976ddbb0bfe5e"
+      "assetId": "1a0d01dc733bce9cf2e976ddbb0bfe5e",
+      "size": 1952092
     },
     {
       "author": "MIL",
@@ -1652,6 +1797,8 @@
           "1.0.1"
         ]
       },
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -1666,7 +1813,8 @@
       "summaryEnUs": "",
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "ea881441f2fee44892bff9318d90e3cc"
+      "assetId": "ea881441f2fee44892bff9318d90e3cc",
+      "size": 540940
     },
     {
       "author": "MIL",
@@ -1686,6 +1834,8 @@
           "1.6.0"
         ]
       },
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -1700,7 +1850,8 @@
       "summaryEnUs": "",
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "e247b80ac29011a438025727723d3715"
+      "assetId": "e247b80ac29011a438025727723d3715",
+      "size": 2572176
     },
     {
       "author": "Central de Traduções",
@@ -1741,6 +1892,8 @@
           }
         }
       ],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -1810,6 +1963,8 @@
           }
         }
       ],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -1839,6 +1994,8 @@
       "contentTypes": [
         "translation"
       ],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -1854,7 +2011,8 @@
       "compatibility": {},
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "b4431b530a5060d5d16752e041e6407a"
+      "assetId": "b4431b530a5060d5d16752e041e6407a",
+      "size": 77807
     },
     {
       "author": "MIL",
@@ -1877,6 +2035,8 @@
       },
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-04",
       "summary": "",
       "tags": [],
       "installTarget": "",
@@ -1886,7 +2046,8 @@
       "summaryPtBr": "",
       "summaryEnUs": "",
       "assetType": "translation-package",
-      "assetId": "b258339c9c023bc5150cf958a2e8c1e7"
+      "assetId": "b258339c9c023bc5150cf958a2e8c1e7",
+      "size": 21474673
     },
     {
       "author": "GbJ",
@@ -1900,6 +2061,8 @@
       "contentTypes": [
         "translation"
       ],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -1915,7 +2078,8 @@
       "compatibility": {},
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "6f4f2e718b07f60ccdc9c705cf3a8574"
+      "assetId": "6f4f2e718b07f60ccdc9c705cf3a8574",
+      "size": 68223
     },
     {
       "author": "Delson",
@@ -1933,6 +2097,8 @@
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/hunter-x-hunter-nen-impact-delson.png",
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-04",
       "summary": "",
       "tags": [],
       "installTarget": "",
@@ -1943,7 +2109,8 @@
       "summaryEnUs": "",
       "compatibility": {},
       "assetType": "translation-package",
-      "assetId": "c18ab4579789d56da4109f0602e338cf"
+      "assetId": "c18ab4579789d56da4109f0602e338cf",
+      "size": 23223927
     },
     {
       "author": "MIL",
@@ -1970,6 +2137,8 @@
         "layeredfs",
         "port"
       ],
+      "addedAt": "2026-03-25",
+      "updatedAt": "2026-04-03",
       "featured": false,
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/i-am-setsuna-ptbr.png",
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/9a40f3674fd0e36445ee4958093c6ed9b972e6428049152decde822af9b0cf05.jpg",
@@ -1982,7 +2151,8 @@
       "summaryEnUs": "Porte para Switch da traducao em portugues do Brasil de I Am Setsuna, com interface adaptada e texturas traduzidas.",
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "4a071d9949c70b1b461f98ad910eaee2"
+      "assetId": "4a071d9949c70b1b461f98ad910eaee2",
+      "size": 28454738
     },
     {
       "author": "MIL",
@@ -2002,6 +2172,8 @@
           "1.0.1"
         ]
       },
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -2016,7 +2188,8 @@
       "summaryEnUs": "",
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "d614f59afb8b4f93634ea1ad1faa56c3"
+      "assetId": "d614f59afb8b4f93634ea1ad1faa56c3",
+      "size": 1159573
     },
     {
       "author": "MIL",
@@ -2036,6 +2209,8 @@
           "1.8.1"
         ]
       },
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -2050,7 +2225,8 @@
       "summaryEnUs": "",
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "3f7be0c11a6d1d423e71fc06a5c0f7e6"
+      "assetId": "3f7be0c11a6d1d423e71fc06a5c0f7e6",
+      "size": 67653163
     },
     {
       "author": "KCD Brasil",
@@ -2068,6 +2244,8 @@
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/kingdom-come-deliverance-royal-kcdbrasil.png",
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-04",
       "summary": "",
       "tags": [],
       "installTarget": "",
@@ -2078,7 +2256,8 @@
       "summaryEnUs": "",
       "compatibility": {},
       "assetType": "translation-package",
-      "assetId": "a03382c997322c81ba44a8ad24f3d3e8"
+      "assetId": "a03382c997322c81ba44a8ad24f3d3e8",
+      "size": 9831256
     },
     {
       "author": "Phantasie",
@@ -2098,6 +2277,8 @@
           "1.0"
         ]
       },
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -2112,7 +2293,8 @@
       "summaryEnUs": "",
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "5d3d35fa81fe112d1cbb2da4c5917899"
+      "assetId": "5d3d35fa81fe112d1cbb2da4c5917899",
+      "size": 44588509
     },
     {
       "author": "MIL",
@@ -2153,6 +2335,8 @@
           }
         }
       ],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -2186,6 +2370,8 @@
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/lego-city-undercover-mil-dub.png",
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-04",
       "summary": "",
       "tags": [],
       "installTarget": "",
@@ -2196,7 +2382,8 @@
       "summaryEnUs": "",
       "compatibility": {},
       "assetType": "translation-package",
-      "assetId": "2487cc62a07467676b75acfd296d3eb0"
+      "assetId": "2487cc62a07467676b75acfd296d3eb0",
+      "size": 382
     },
     {
       "author": "MIL",
@@ -2222,6 +2409,8 @@
       },
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-04",
       "summary": "",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/73fb00aad109032c9281c884b28484535ae544e8c1bfa48a912137ef1f7f7629.jpg",
@@ -2230,7 +2419,8 @@
       "summaryPtBr": "",
       "summaryEnUs": "",
       "assetType": "translation-package",
-      "assetId": "b741b58b41cbbb0e0df24a32a90f62c0"
+      "assetId": "b741b58b41cbbb0e0df24a32a90f62c0",
+      "size": 18876266
     },
     {
       "author": "MIL",
@@ -2256,6 +2446,8 @@
       },
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-04",
       "summary": "",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/1bcfaafa96d7b8a1d205908ee2279e9525ced909da33b9c890812e8c3025ff85.jpg",
@@ -2264,7 +2456,8 @@
       "summaryPtBr": "",
       "summaryEnUs": "",
       "assetType": "translation-package",
-      "assetId": "33a4f2e9f3db0b89280a30568abfedc7"
+      "assetId": "33a4f2e9f3db0b89280a30568abfedc7",
+      "size": 976996
     },
     {
       "author": "MIL",
@@ -2284,6 +2477,8 @@
           "1.03"
         ]
       },
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -2298,7 +2493,8 @@
       "summaryEnUs": "",
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "ea80fa18bfa229b6b85e68de0304d5f5"
+      "assetId": "ea80fa18bfa229b6b85e68de0304d5f5",
+      "size": 25245339
     },
     {
       "author": "MIL",
@@ -2312,6 +2508,8 @@
       "contentTypes": [
         "translation"
       ],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -2327,7 +2525,8 @@
       "compatibility": {},
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "f92dd8f04bc8220910f368ffd194253a"
+      "assetId": "f92dd8f04bc8220910f368ffd194253a",
+      "size": 635870
     },
     {
       "author": "MIL",
@@ -2341,6 +2540,8 @@
       "contentTypes": [
         "translation"
       ],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -2356,7 +2557,8 @@
       "compatibility": {},
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "1fa633cbe56871e2e2a5d0acb34aa619"
+      "assetId": "1fa633cbe56871e2e2a5d0acb34aa619",
+      "size": 14823384
     },
     {
       "author": "MIL",
@@ -2376,6 +2578,8 @@
           "1.0.3"
         ]
       },
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -2390,7 +2594,8 @@
       "summaryEnUs": "",
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "b4385b0fa18b59c2a50077c7e71ca3d0"
+      "assetId": "b4385b0fa18b59c2a50077c7e71ca3d0",
+      "size": 6114720
     },
     {
       "author": "MIL",
@@ -2414,6 +2619,8 @@
       },
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-04",
       "summary": "",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/ce5d8550709808b004a99f4c6671e67ab4eec459d86985f8945c76107f2d7125.jpg",
@@ -2424,7 +2631,8 @@
       "summaryPtBr": "",
       "summaryEnUs": "",
       "assetType": "translation-package",
-      "assetId": "aba2b050385f622d36000bd2702a0161"
+      "assetId": "aba2b050385f622d36000bd2702a0161",
+      "size": 59915386
     },
     {
       "author": "Eviltrainer",
@@ -2438,6 +2646,8 @@
       "contentTypes": [
         "translation"
       ],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -2453,7 +2663,8 @@
       "compatibility": {},
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "e344f4d87c7c93ad02a1f3660b72033a"
+      "assetId": "e344f4d87c7c93ad02a1f3660b72033a",
+      "size": 142949997
     },
     {
       "author": "Angel333119",
@@ -2533,6 +2744,8 @@
           }
         }
       ],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -2562,6 +2775,8 @@
       "contentTypes": [
         "translation"
       ],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -2577,7 +2792,8 @@
       "compatibility": {},
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "8c29140802e5cde2f589bf0f41488256"
+      "assetId": "8c29140802e5cde2f589bf0f41488256",
+      "size": 166561
     },
     {
       "author": "MIL",
@@ -2591,6 +2807,8 @@
       "contentTypes": [
         "translation"
       ],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -2606,7 +2824,8 @@
       "compatibility": {},
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "9eaad6d0ab9f40e0a369103260ecc1f0"
+      "assetId": "9eaad6d0ab9f40e0a369103260ecc1f0",
+      "size": 56940413
     },
     {
       "author": "Brazilian Warriors",
@@ -2637,11 +2856,14 @@
       },
       "featured": false,
       "variants": [],
+      "addedAt": "2026-12-19",
+      "updatedAt": "2026-12-19",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/344b6e99120a3dcc7e6ff7ecad98d5b4f68be15b4ecfc7d387a4bb110936b06c.jpg",
       "intro": "Junte-se ao jovem rei, Evan, em sua épica missão para fundar um novo reino e salvar seu mundo. A Prince's Edition inclui o jogo completo e todos os DLCs.",
       "assetType": "translation-package",
-      "assetId": "fc416fde4a7554fd993ad1175a4e1999"
+      "assetId": "fc416fde4a7554fd993ad1175a4e1999",
+      "size": 1667402592
     },
     {
       "author": "Delson",
@@ -2655,6 +2877,8 @@
       "contentTypes": [
         "translation"
       ],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -2670,7 +2894,8 @@
       "compatibility": {},
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "ae10ddb1648e890cd7041227a70eb7a5"
+      "assetId": "ae10ddb1648e890cd7041227a70eb7a5",
+      "size": 599669
     },
     {
       "author": "João Vinicius",
@@ -2684,6 +2909,8 @@
       "contentTypes": [
         "translation"
       ],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -2699,7 +2926,8 @@
       "compatibility": {},
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "06e245ea96038b22fc59b75db882640a"
+      "assetId": "06e245ea96038b22fc59b75db882640a",
+      "size": 249716
     },
     {
       "author": "Delson",
@@ -2719,6 +2947,8 @@
           "1.0.2"
         ]
       },
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -2733,7 +2963,8 @@
       "summaryEnUs": "",
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "59be019c02fc2e97da1a547adadf6453"
+      "assetId": "59be019c02fc2e97da1a547adadf6453",
+      "size": 1003611655
     },
     {
       "author": "Eviltrainer",
@@ -2753,6 +2984,8 @@
           "2.0.0"
         ]
       },
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -2767,7 +3000,8 @@
       "summaryEnUs": "",
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "58fbb078b1c914b0fed6ac6bb43d5bad"
+      "assetId": "58fbb078b1c914b0fed6ac6bb43d5bad",
+      "size": 46695616
     },
     {
       "author": "MIL",
@@ -2781,6 +3015,8 @@
       "contentTypes": [
         "translation"
       ],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -2796,7 +3032,8 @@
       "compatibility": {},
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "a4026e892098b37f605d6242bf03a360"
+      "assetId": "a4026e892098b37f605d6242bf03a360",
+      "size": 3105493
     },
     {
       "author": "Delson",
@@ -2810,6 +3047,8 @@
       "contentTypes": [
         "translation"
       ],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -2825,7 +3064,8 @@
       "compatibility": {},
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "769992a4459b94a60839e78e12494f22"
+      "assetId": "769992a4459b94a60839e78e12494f22",
+      "size": 326972600
     },
     {
       "author": "MIL",
@@ -2872,6 +3112,8 @@
         "traducao",
         "layeredfs"
       ],
+      "addedAt": "2026-03-25",
+      "updatedAt": "2026-04-03",
       "featured": false,
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/patapon-12-replay-ptbr.png",
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/0de04238a85a4c5deb0a18e468c48a122bcd5050b4813938a579668a4a9685fa.jpg",
@@ -2899,6 +3141,8 @@
       "contentTypes": [
         "translation"
       ],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -2914,7 +3158,8 @@
       "compatibility": {},
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "45636a2c675f59691877ab4c5749d5d1"
+      "assetId": "45636a2c675f59691877ab4c5749d5d1",
+      "size": 1158156
     },
     {
       "author": "MIL",
@@ -2928,6 +3173,8 @@
       "contentTypes": [
         "translation"
       ],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -2943,7 +3190,8 @@
       "compatibility": {},
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "f39cc753961069929ecfe9e3eb3ecf26"
+      "assetId": "f39cc753961069929ecfe9e3eb3ecf26",
+      "size": 21955
     },
     {
       "author": "MIL",
@@ -2957,6 +3205,8 @@
       "contentTypes": [
         "translation"
       ],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -2972,7 +3222,8 @@
       "compatibility": {},
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "cd0b68fabed847888128c0be11fa28ce"
+      "assetId": "cd0b68fabed847888128c0be11fa28ce",
+      "size": 42365146
     },
     {
       "author": "MIL",
@@ -3013,6 +3264,8 @@
           }
         }
       ],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -3075,6 +3328,8 @@
         "traducao",
         "layeredfs"
       ],
+      "addedAt": "2026-03-25",
+      "updatedAt": "2026-04-03",
       "featured": false,
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/puzzle-quest-immortal-edition-ptbr.png",
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/20e2c98d5bdd8c3eed84b5678c8c1915185f5d95503eb4a79eb792c17c955f67.jpg",
@@ -3102,6 +3357,8 @@
       "contentTypes": [
         "translation"
       ],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -3117,7 +3374,8 @@
       "compatibility": {},
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "8876b1a3f094b2267964c88a841bd8e7"
+      "assetId": "8876b1a3f094b2267964c88a841bd8e7",
+      "size": 41547144
     },
     {
       "author": "Eviltrainer",
@@ -3131,6 +3389,8 @@
       "contentTypes": [
         "dub"
       ],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -3146,7 +3406,8 @@
       "compatibility": {},
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "e8fccf241c6b31b71a8be3fe050b358f"
+      "assetId": "e8fccf241c6b31b71a8be3fe050b358f",
+      "size": 124518180
     },
     {
       "author": "Eviltrainer",
@@ -3160,6 +3421,8 @@
       "contentTypes": [
         "translation"
       ],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -3175,7 +3438,8 @@
       "compatibility": {},
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "bfb92df37d91c7c539968582cd730c9f"
+      "assetId": "bfb92df37d91c7c539968582cd730c9f",
+      "size": 72965137
     },
     {
       "author": "Eviltrainer",
@@ -3189,6 +3453,8 @@
       "contentTypes": [
         "dub"
       ],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -3204,7 +3470,8 @@
       "compatibility": {},
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "d4c3c015c8558d85ca4961c5be89f47e"
+      "assetId": "d4c3c015c8558d85ca4961c5be89f47e",
+      "size": 68510118
     },
     {
       "author": "Eviltrainer",
@@ -3218,6 +3485,8 @@
       "contentTypes": [
         "translation"
       ],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -3233,7 +3502,8 @@
       "compatibility": {},
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "a6a366bbc05a295b767fb2f25bd247c5"
+      "assetId": "a6a366bbc05a295b767fb2f25bd247c5",
+      "size": 40400669
     },
     {
       "author": "Eviltrainer",
@@ -3247,6 +3517,8 @@
       "contentTypes": [
         "dub"
       ],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -3262,7 +3534,8 @@
       "compatibility": {},
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "b917b2e16489b18ca49d8fff9e224fe8"
+      "assetId": "b917b2e16489b18ca49d8fff9e224fe8",
+      "size": 559310061
     },
     {
       "author": "Eviltrainer",
@@ -3276,6 +3549,8 @@
       "contentTypes": [
         "translation"
       ],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -3291,7 +3566,8 @@
       "compatibility": {},
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "3a787665e5470235f345f376a42e7769"
+      "assetId": "3a787665e5470235f345f376a42e7769",
+      "size": 212207479
     },
     {
       "author": "MIL",
@@ -3311,6 +3587,8 @@
           "1.0.1"
         ]
       },
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -3325,7 +3603,8 @@
       "summaryEnUs": "",
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "8dcc229c89492459121850c8376b8a1a"
+      "assetId": "8dcc229c89492459121850c8376b8a1a",
+      "size": 3621632
     },
     {
       "author": "MIL",
@@ -3345,6 +3624,8 @@
           "1.0.10"
         ]
       },
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -3359,7 +3640,8 @@
       "summaryEnUs": "",
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "fb7b309abd343dd920f0f84f303b7e2d"
+      "assetId": "fb7b309abd343dd920f0f84f303b7e2d",
+      "size": 9269762
     },
     {
       "author": "MIL",
@@ -3373,6 +3655,8 @@
       "contentTypes": [
         "translation"
       ],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -3388,7 +3672,8 @@
       "compatibility": {},
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "617914b714840f035ca69cbc4fc407bb"
+      "assetId": "617914b714840f035ca69cbc4fc407bb",
+      "size": 146027
     },
     {
       "author": "MIL",
@@ -3408,6 +3693,8 @@
           "2.1.0.2722"
         ]
       },
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -3422,7 +3709,8 @@
       "summaryEnUs": "",
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "7a98575b67b56712e76993c5001ef364"
+      "assetId": "7a98575b67b56712e76993c5001ef364",
+      "size": 1643911
     },
     {
       "author": "MIL",
@@ -3448,6 +3736,8 @@
       },
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-04",
       "summary": "",
       "tags": [],
       "installTarget": "",
@@ -3455,7 +3745,8 @@
       "summaryPtBr": "",
       "summaryEnUs": "",
       "assetType": "translation-package",
-      "assetId": "e468050b2ad8dae006d7f83d2b5cdf8e"
+      "assetId": "e468050b2ad8dae006d7f83d2b5cdf8e",
+      "size": 61446482
     },
     {
       "author": "MIL",
@@ -3481,6 +3772,8 @@
       },
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-04",
       "summary": "",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/6a2b23e3b2ace9cdd6568de72b9eefe923e258aed30e7b30dddaa7196806b478.jpg",
@@ -3489,7 +3782,8 @@
       "summaryPtBr": "",
       "summaryEnUs": "",
       "assetType": "translation-package",
-      "assetId": "2f0684ea89138551cec702d1971e02f1"
+      "assetId": "2f0684ea89138551cec702d1971e02f1",
+      "size": 1802365
     },
     {
       "author": "MIL",
@@ -3515,6 +3809,8 @@
       },
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-04",
       "summary": "",
       "tags": [],
       "installTarget": "",
@@ -3522,7 +3818,8 @@
       "summaryPtBr": "",
       "summaryEnUs": "",
       "assetType": "translation-package",
-      "assetId": "117912cc73b01dd719fb6187b100f52c"
+      "assetId": "117912cc73b01dd719fb6187b100f52c",
+      "size": 2856488
     },
     {
       "author": "MIL",
@@ -3542,6 +3839,8 @@
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/miraculous-paris-under-siege-ptbr.png",
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-04",
       "summary": "",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/d4d01ec887e9d52597542b5a2f75d01149ff9af0b887bee15817b35c95c72e8e.jpg",
@@ -3551,7 +3850,8 @@
       "summaryEnUs": "",
       "compatibility": {},
       "assetType": "translation-package",
-      "assetId": "bc915435ba2b783f90ba2888749d1078"
+      "assetId": "bc915435ba2b783f90ba2888749d1078",
+      "size": 30235810
     },
     {
       "author": "MIL",
@@ -3571,6 +3871,8 @@
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/sol-search-of-light-ptbr.png",
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-04",
       "summary": "",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/5cafe2bb89234c787d7429ed9360a51c67070f625024754516fca41eb20b7e56.jpg",
@@ -3580,7 +3882,8 @@
       "summaryEnUs": "",
       "compatibility": {},
       "assetType": "translation-package",
-      "assetId": "30ef648d2107a52aad8b339912d6cfbc"
+      "assetId": "30ef648d2107a52aad8b339912d6cfbc",
+      "size": 3823124
     },
     {
       "author": "MIL",
@@ -3600,6 +3903,8 @@
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/stalker-call-of-prypiat-ptbr.png",
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-04",
       "summary": "",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/6538de1d046e13b49d46d9fb712e35908b63c31176d544378de93acb98f78519.jpg",
@@ -3609,7 +3914,8 @@
       "summaryEnUs": "",
       "compatibility": {},
       "assetType": "translation-package",
-      "assetId": "37b058b7f53998c1a720bb7524e5afda"
+      "assetId": "37b058b7f53998c1a720bb7524e5afda",
+      "size": 363299
     },
     {
       "author": "MIL",
@@ -3629,6 +3935,8 @@
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/stalker-clear-sky-ptbr.png",
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-04",
       "summary": "",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/1c97cf2117e2afa1fc01c691250313c3817e0204abe3e21419c8e059558954bf.jpg",
@@ -3638,7 +3946,8 @@
       "summaryEnUs": "",
       "compatibility": {},
       "assetType": "translation-package",
-      "assetId": "5b12f0e2e4dcb846123a75fef3e29136"
+      "assetId": "5b12f0e2e4dcb846123a75fef3e29136",
+      "size": 364153
     },
     {
       "author": "MIL",
@@ -3658,6 +3967,8 @@
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/stalker-shadow-of-chornobyl-ptbr.png",
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-04",
       "summary": "",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/aa102992d5db0c7cc3adf5774bda44110afd7e7de2b0e5d40e8aa0aecf6f6831.jpg",
@@ -3667,7 +3978,8 @@
       "summaryEnUs": "",
       "compatibility": {},
       "assetType": "translation-package",
-      "assetId": "79334aaaa2a50a77c2761efcc6f395bf"
+      "assetId": "79334aaaa2a50a77c2761efcc6f395bf",
+      "size": 338521
     },
     {
       "author": "MIL",
@@ -3693,6 +4005,8 @@
       },
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-04",
       "summary": "",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/e76b55cdfdb2c66e173be499207d530ca8931c5a654af19f3af57e974423cd41.jpg",
@@ -3701,7 +4015,8 @@
       "summaryPtBr": "",
       "summaryEnUs": "",
       "assetType": "translation-package",
-      "assetId": "a295e5cca0fe92c8e4ff9b5cb89827a7"
+      "assetId": "a295e5cca0fe92c8e4ff9b5cb89827a7",
+      "size": 1898578
     },
     {
       "author": "Delson",
@@ -3727,6 +4042,8 @@
       },
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-04",
       "summary": "",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/b70126017f0364b6e7019373b1e93ea436497447be4d7f057c8924f66f880c85.jpg",
@@ -3735,7 +4052,8 @@
       "summaryPtBr": "",
       "summaryEnUs": "",
       "assetType": "translation-package",
-      "assetId": "0d4bb5d23cc610b0e633e075cb0bd0a4"
+      "assetId": "0d4bb5d23cc610b0e633e075cb0bd0a4",
+      "size": 4266673
     },
     {
       "author": "MIL",
@@ -3755,6 +4073,8 @@
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/selfloss-ptbr.png",
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-04",
       "summary": "",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/11399a32921ba11ae0f114657e08e71419f2bc385d2c6d4aa956b7436939fb74.jpg",
@@ -3764,7 +4084,8 @@
       "summaryEnUs": "",
       "compatibility": {},
       "assetType": "translation-package",
-      "assetId": "4179e417a7d527f5f9f54bce69f876c4"
+      "assetId": "4179e417a7d527f5f9f54bce69f876c4",
+      "size": 39493674
     },
     {
       "author": "MIL",
@@ -3784,6 +4105,8 @@
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/shadow-of-the-ninja-reborn-ptbr.png",
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-04",
       "summary": "",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/0b1e95bd044213ed21525e3914c1be8d9a9a5b70c28952e1474943c9bb46ae69.jpg",
@@ -3793,7 +4116,8 @@
       "summaryEnUs": "",
       "compatibility": {},
       "assetType": "translation-package",
-      "assetId": "a5e719611b534c18e03744111be02f98"
+      "assetId": "a5e719611b534c18e03744111be02f98",
+      "size": 71705307
     },
     {
       "author": "MIL",
@@ -3813,6 +4137,8 @@
           "1.0.3"
         ]
       },
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -3827,7 +4153,8 @@
       "summaryEnUs": "",
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "2967d6c4a63c9b95ad1d9b8cd7d06ab1"
+      "assetId": "2967d6c4a63c9b95ad1d9b8cd7d06ab1",
+      "size": 264232
     },
     {
       "author": "MIL",
@@ -3845,6 +4172,8 @@
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/snow-bros-wonderland-ptbr.png",
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-04",
       "summary": "",
       "tags": [],
       "installTarget": "",
@@ -3855,7 +4184,8 @@
       "summaryEnUs": "",
       "compatibility": {},
       "assetType": "translation-package",
-      "assetId": "8cb81ecf6e5e5380a4873f4094d28f6f"
+      "assetId": "8cb81ecf6e5e5380a4873f4094d28f6f",
+      "size": 821916
     },
     {
       "author": "MIL",
@@ -3881,6 +4211,8 @@
       },
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-04",
       "summary": "",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/a6289479dbb8e2696646b377d558dab45aa05fd95e3c87dddb6ece25623720d7.jpg",
@@ -3889,7 +4221,8 @@
       "summaryPtBr": "",
       "summaryEnUs": "",
       "assetType": "translation-package",
-      "assetId": "3eb73abaf6895a1abcc6a263f8f603e2"
+      "assetId": "3eb73abaf6895a1abcc6a263f8f603e2",
+      "size": 82268
     },
     {
       "author": "Delson",
@@ -3909,6 +4242,8 @@
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/spindle-delson.png",
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-04",
       "summary": "",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/4c7d5059271248e67c186cf47bfb781405b5ecac2c7ae0f7ef25c7fd45ace0b2.jpg",
@@ -3918,7 +4253,8 @@
       "summaryEnUs": "",
       "compatibility": {},
       "assetType": "translation-package",
-      "assetId": "4d2ac53ddb2caeca91fef331ca562cb2"
+      "assetId": "4d2ac53ddb2caeca91fef331ca562cb2",
+      "size": 652636172
     },
     {
       "author": "GbJ",
@@ -3944,6 +4280,8 @@
       },
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-04",
       "summary": "",
       "tags": [],
       "installTarget": "",
@@ -3951,7 +4289,8 @@
       "summaryPtBr": "",
       "summaryEnUs": "",
       "assetType": "translation-package",
-      "assetId": "539d3f95260809629c07791db8cd8bb3"
+      "assetId": "539d3f95260809629c07791db8cd8bb3",
+      "size": 788649
     },
     {
       "author": "MIL",
@@ -3971,6 +4310,8 @@
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/spyxania-operation-memories-ptbr.png",
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-04",
       "summary": "",
       "tags": [],
       "installTarget": "",
@@ -3979,7 +4320,8 @@
       "summaryEnUs": "",
       "compatibility": {},
       "assetType": "translation-package",
-      "assetId": "9314c59db60f33f1c901145480806e28"
+      "assetId": "9314c59db60f33f1c901145480806e28",
+      "size": 700593
     },
     {
       "author": "Tiago Tech",
@@ -4005,6 +4347,8 @@
       },
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-04",
       "summary": "",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/5b0c80027a2b43608d83a54911a3e9857df5c5c8df2704e145f1206c46b4487c.jpg",
@@ -4013,7 +4357,8 @@
       "summaryPtBr": "",
       "summaryEnUs": "",
       "assetType": "translation-package",
-      "assetId": "4821b94894779fc28dacd327287e9c67"
+      "assetId": "4821b94894779fc28dacd327287e9c67",
+      "size": 941925
     },
     {
       "author": "MIL",
@@ -4033,6 +4378,8 @@
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/stasis-bone-totem-ptbr.png",
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-04",
       "summary": "",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/eaad5a6bb2023b5ce38e84e13dbdc8b3f67657577556d0866c3863275d2a2b1b.jpg",
@@ -4042,7 +4389,8 @@
       "summaryEnUs": "",
       "compatibility": {},
       "assetType": "translation-package",
-      "assetId": "c1668a80e723f6645f6fda09395a1b6f"
+      "assetId": "c1668a80e723f6645f6fda09395a1b6f",
+      "size": 274287
     },
     {
       "author": "MIL",
@@ -4068,6 +4416,8 @@
       },
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-04",
       "summary": "",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/3267c984d116fc570fb784cb33e9ecc7a6aefa2ea2b333a2d54eb7e665588af2.jpg",
@@ -4076,7 +4426,8 @@
       "summaryPtBr": "",
       "summaryEnUs": "",
       "assetType": "translation-package",
-      "assetId": "b3d6b3ba4034ea0fd54ca744324542c7"
+      "assetId": "b3d6b3ba4034ea0fd54ca744324542c7",
+      "size": 1265671
     },
     {
       "author": "MIL",
@@ -4096,6 +4447,8 @@
           "1.1.0"
         ]
       },
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -4110,7 +4463,8 @@
       "summaryEnUs": "",
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "8f3190188b12707ab76e9ec6440edc48"
+      "assetId": "8f3190188b12707ab76e9ec6440edc48",
+      "size": 145438224
     },
     {
       "author": "PKG",
@@ -4130,6 +4484,8 @@
           "1.02"
         ]
       },
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -4144,7 +4500,8 @@
       "summaryEnUs": "",
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "7c1d71dd4baf94a03fda57f9c169c23d"
+      "assetId": "7c1d71dd4baf94a03fda57f9c169c23d",
+      "size": 736153
     },
     {
       "author": "MIL",
@@ -4165,6 +4522,8 @@
           "13.0.4"
         ]
       },
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -4178,7 +4537,8 @@
       "summaryEnUs": "",
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "09500aaa57ae68a9b2550b12a31dd75c"
+      "assetId": "09500aaa57ae68a9b2550b12a31dd75c",
+      "size": 419944700
     },
     {
       "author": "MIL",
@@ -4199,6 +4559,8 @@
           "13.0.4"
         ]
       },
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -4212,7 +4574,8 @@
       "summaryEnUs": "",
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "6ad31184046c0c7181d517dbd4163a43"
+      "assetId": "6ad31184046c0c7181d517dbd4163a43",
+      "size": 3337868
     },
     {
       "author": "MIL",
@@ -4230,6 +4593,8 @@
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/sword-art-online-fractured-daydream-ptbr.png",
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-04",
       "summary": "",
       "tags": [],
       "installTarget": "",
@@ -4240,7 +4605,8 @@
       "summaryEnUs": "",
       "compatibility": {},
       "assetType": "translation-package",
-      "assetId": "2d9cf0327a06159413b3556e4976c051"
+      "assetId": "2d9cf0327a06159413b3556e4976c051",
+      "size": 19584958
     },
     {
       "author": "Junior Passos",
@@ -4260,6 +4626,8 @@
         "traducao",
         "layeredfs"
       ],
+      "addedAt": "2026-03-25",
+      "updatedAt": "2026-04-03",
       "featured": false,
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/synth-riders-ptbr.png",
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/ab60c6e8dcc7082d80a45e7dc25e1a77c3235c1b3d2a8416b9c593af5425e652.jpg",
@@ -4273,7 +4641,8 @@
       "compatibility": {},
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "f20175b199a9cc8e7e7d60d1e56cba83"
+      "assetId": "f20175b199a9cc8e7e7d60d1e56cba83",
+      "size": 34374438
     },
     {
       "author": "Junior Passos",
@@ -4297,6 +4666,8 @@
       },
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-04",
       "summary": "",
       "tags": [],
       "installTarget": "",
@@ -4306,7 +4677,8 @@
       "summaryPtBr": "",
       "summaryEnUs": "",
       "assetType": "translation-package",
-      "assetId": "757f789f829839f8d196815774a09b9d"
+      "assetId": "757f789f829839f8d196815774a09b9d",
+      "size": 18573251
     },
     {
       "author": "Junior Passos",
@@ -4329,6 +4701,8 @@
       },
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-04",
       "summary": "",
       "tags": [],
       "installTarget": "",
@@ -4338,7 +4712,8 @@
       "summaryPtBr": "",
       "summaryEnUs": "",
       "assetType": "translation-package",
-      "assetId": "265083cbc85c49826c69097f9c065e6b"
+      "assetId": "265083cbc85c49826c69097f9c065e6b",
+      "size": 18573211
     },
     {
       "author": "MIL",
@@ -4367,11 +4742,14 @@
       },
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-08",
       "tags": [],
       "installTarget": "",
       "intro": "Tales of Graces f está de volta com uma versão mais linda e mais fácil de jogar!",
       "assetType": "translation-package",
-      "assetId": "5e7baf612e2daf8ddae158e131301952"
+      "assetId": "5e7baf612e2daf8ddae158e131301952",
+      "size": 1458379000
     },
     {
       "author": "PKG",
@@ -4391,6 +4769,8 @@
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/tales-of-xillia-remaster-mil-pkg-eur.png",
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-04",
       "summary": "",
       "tags": [],
       "installTarget": "",
@@ -4399,7 +4779,8 @@
       "summaryEnUs": "",
       "compatibility": {},
       "assetType": "translation-package",
-      "assetId": "ecc58e863e22781c1d513795483ba713"
+      "assetId": "ecc58e863e22781c1d513795483ba713",
+      "size": 18194919
     },
     {
       "author": "PKG",
@@ -4419,6 +4800,8 @@
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/tales-of-xillia-remaster-mil-pkg-jpn.png",
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-04",
       "summary": "",
       "tags": [],
       "installTarget": "",
@@ -4427,7 +4810,8 @@
       "summaryEnUs": "",
       "compatibility": {},
       "assetType": "translation-package",
-      "assetId": "0c0c073830051c00148377c6cd7f0b11"
+      "assetId": "0c0c073830051c00148377c6cd7f0b11",
+      "size": 18194919
     },
     {
       "author": "MIL",
@@ -4447,6 +4831,8 @@
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/tmnt-arcade-wrath-of-mutants-ptbr.png",
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-04",
       "summary": "",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/de3d90cfc5d12e1c2d80fd6c932547bd36132c2692abbedddc7ffec8d4bc3eb7.jpg",
@@ -4456,7 +4842,8 @@
       "summaryEnUs": "",
       "compatibility": {},
       "assetType": "translation-package",
-      "assetId": "8f07717a9f11043446b20208a925c634"
+      "assetId": "8f07717a9f11043446b20208a925c634",
+      "size": 114168811
     },
     {
       "author": "MIL",
@@ -4482,6 +4869,8 @@
       },
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-04",
       "summary": "",
       "tags": [],
       "installTarget": "",
@@ -4489,7 +4878,8 @@
       "summaryPtBr": "",
       "summaryEnUs": "",
       "assetType": "translation-package",
-      "assetId": "d65f6316e28429f047994d2c05934338"
+      "assetId": "d65f6316e28429f047994d2c05934338",
+      "size": 4837116
     },
     {
       "author": "MIL",
@@ -4515,6 +4905,8 @@
       },
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-04",
       "summary": "",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/0c7b508b6d7237579218f76f4c8cffc45e633a3c2d8fd7d05a1f4462081478e3.jpg",
@@ -4523,7 +4915,8 @@
       "summaryPtBr": "",
       "summaryEnUs": "",
       "assetType": "translation-package",
-      "assetId": "a3b6615e022904009054c5e1702c5ee8"
+      "assetId": "a3b6615e022904009054c5e1702c5ee8",
+      "size": 497480
     },
     {
       "author": "MIL",
@@ -4537,6 +4930,8 @@
       "contentTypes": [
         "dub"
       ],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -4552,7 +4947,8 @@
       "compatibility": {},
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "ae6f10745392678d554f9bc1725b752d"
+      "assetId": "ae6f10745392678d554f9bc1725b752d",
+      "size": 56829902
     },
     {
       "author": "MIL",
@@ -4572,6 +4968,8 @@
           "1.1.404.0"
         ]
       },
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -4586,7 +4984,8 @@
       "summaryEnUs": "",
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "87a8d0a2c6b9dc5847f6b971c5c16486"
+      "assetId": "87a8d0a2c6b9dc5847f6b971c5c16486",
+      "size": 2661720127
     },
     {
       "author": "MIL",
@@ -4606,6 +5005,8 @@
           "1.1.404.0"
         ]
       },
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -4620,7 +5021,8 @@
       "summaryEnUs": "",
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "9dadb3959d4bb15ec511560fa3305a6f"
+      "assetId": "9dadb3959d4bb15ec511560fa3305a6f",
+      "size": 190954264
     },
     {
       "author": "Phantasie",
@@ -4640,6 +5042,8 @@
           "1.0.3"
         ]
       },
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -4654,7 +5058,8 @@
       "summaryEnUs": "",
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "ee40e4b72b4ebbee6e8fef6cb85b3036"
+      "assetId": "ee40e4b72b4ebbee6e8fef6cb85b3036",
+      "size": 26552597
     },
     {
       "author": "Joaohrs2",
@@ -4668,6 +5073,8 @@
       "contentTypes": [
         "dub"
       ],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -4683,7 +5090,8 @@
       "compatibility": {},
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "295c7de81f7adf3446fa679c2b0be69b"
+      "assetId": "295c7de81f7adf3446fa679c2b0be69b",
+      "size": 271968782
     },
     {
       "author": "Joaohrs2",
@@ -4697,6 +5105,8 @@
       "contentTypes": [
         "translation"
       ],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -4712,7 +5122,8 @@
       "compatibility": {},
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "7dc8c449d38aa67c4571bfc6dd20ca24"
+      "assetId": "7dc8c449d38aa67c4571bfc6dd20ca24",
+      "size": 2465584
     },
     {
       "author": "MIL",
@@ -4753,6 +5164,8 @@
           }
         }
       ],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -4782,6 +5195,8 @@
       "contentTypes": [
         "translation"
       ],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -4797,7 +5212,8 @@
       "compatibility": {},
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "ddbcb71b48168438ef5bb8d3427546a6"
+      "assetId": "ddbcb71b48168438ef5bb8d3427546a6",
+      "size": 110846749
     },
     {
       "author": "MIL",
@@ -4811,6 +5227,8 @@
       "contentTypes": [
         "translation"
       ],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -4826,7 +5244,8 @@
       "compatibility": {},
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "f8e27276298a4877c69545c83ded63b7"
+      "assetId": "f8e27276298a4877c69545c83ded63b7",
+      "size": 85196744
     },
     {
       "author": "MIL",
@@ -4840,6 +5259,8 @@
       "contentTypes": [
         "translation"
       ],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -4855,7 +5276,8 @@
       "compatibility": {},
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "b121390dd223c6282bda51f7248b638b"
+      "assetId": "b121390dd223c6282bda51f7248b638b",
+      "size": 5604181
     },
     {
       "author": "Gamelab",
@@ -4869,6 +5291,8 @@
       "contentTypes": [
         "translation"
       ],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -4884,7 +5308,8 @@
       "compatibility": {},
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "bb8ee489aa998a63f46524dce84a4601"
+      "assetId": "bb8ee489aa998a63f46524dce84a4601",
+      "size": 25376432
     },
     {
       "author": "MIL",
@@ -4902,6 +5327,8 @@
         "minGameVersion": "1.0.3",
         "maxGameVersion": "1.0.4"
       },
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-03",
       "summary": "",
       "featured": false,
       "tags": [],
@@ -4916,7 +5343,8 @@
       "summaryEnUs": "",
       "variants": [],
       "assetType": "translation-package",
-      "assetId": "e92d2ce75af5f30456b3ce866c248d08"
+      "assetId": "e92d2ce75af5f30456b3ce866c248d08",
+      "size": 953130
     },
     {
       "author": "MIL",
@@ -4936,6 +5364,8 @@
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/train-life-dub-mil.png",
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-05",
       "summary": "",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/a3fcad3205e0c20c2d255895e3ef2594ea5a54a24d3348200d6f164f7b0b8262.jpg",
@@ -4945,7 +5375,8 @@
       "summaryEnUs": "",
       "compatibility": {},
       "assetType": "translation-package",
-      "assetId": "fa208ead71e2079ed9b5a05873eb81b6"
+      "assetId": "fa208ead71e2079ed9b5a05873eb81b6",
+      "size": 17974311
     },
     {
       "author": "João Vinicius",
@@ -4968,13 +5399,16 @@
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/vaporum-joaovinicius.png",
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-05",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/205ebf081d8475822541a1d5940aa8213b42504cffca80bd7ccbfe2855b29cbd.jpg",
       "installTarget": "",
       "intro": "Vaporum é um RPG de exploração de masmorras baseado em grades, ambientado em um cenário steampunk original e inspirado nos clássicos do gênero.",
       "compatibility": {},
       "assetType": "translation-package",
-      "assetId": "a7016496a385a890d47fcd48a0f68c42"
+      "assetId": "a7016496a385a890d47fcd48a0f68c42",
+      "size": 134477
     },
     {
       "author": "MIL",
@@ -5003,12 +5437,15 @@
       },
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-05",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/34677659199991fec0addf33c6aded797b23e4af08b51e4758586f88e12f159b.jpg",
       "installTarget": "",
       "intro": "Cozinhe pratos deliciosos do sul da Índia e viva a jornada de uma família de imigrantes em Venba!",
       "assetType": "translation-package",
-      "assetId": "95d462f239ddf79664674427a49055c1"
+      "assetId": "95d462f239ddf79664674427a49055c1",
+      "size": 1787662
     },
     {
       "author": "MIL",
@@ -5037,12 +5474,15 @@
       },
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-05",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/7d449a4c3877b07d586f029b5ccaf63647964e7e03a1b72af7956a105368357c.jpg",
       "installTarget": "",
       "intro": "Torne-se Júlio Verne e aventure-se nos perigos que se escondem em Hemera, um fantástico mundo paralelo construído a partir de sua imaginação.",
       "assetType": "translation-package",
-      "assetId": "8cdb8f89b1a7432d9ea6e8e142c900ff"
+      "assetId": "8cdb8f89b1a7432d9ea6e8e142c900ff",
+      "size": 920020
     },
     {
       "author": "MIL",
@@ -5071,12 +5511,15 @@
       },
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-05",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/06a78895e2b70cc504e4a41faaafa61a389c2c38a6c933f4d300aadf1991e944.jpg",
       "installTarget": "",
       "intro": "Um baralho para resistir à tempestade",
       "assetType": "translation-package",
-      "assetId": "0bc34f7183839d275893e6c7a4a4cbd8"
+      "assetId": "0bc34f7183839d275893e6c7a4a4cbd8",
+      "size": 280517
     },
     {
       "author": "MIL",
@@ -5105,12 +5548,15 @@
       },
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-05",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/7f1f9422b47f44dccd268907850ed4b2977c84e762b7843e90d6891e11fe70cc.jpg",
       "installTarget": "",
       "intro": "A história de uma jovem bruxa que busca sobreviver a uma perseguição brutal.",
       "assetType": "translation-package",
-      "assetId": "f490cf75242740d6f69d9e5bc33d5873"
+      "assetId": "f490cf75242740d6f69d9e5bc33d5873",
+      "size": 3672425
     },
     {
       "author": "Ripman",
@@ -5159,6 +5605,8 @@
         }
       ],
       "featured": false,
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-05",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/7d9fb141c8650330eee79dff26033346f41d10a96e90bf43c053556ff87e2d73.jpg",
       "installTarget": "",
@@ -5215,6 +5663,8 @@
         }
       ],
       "featured": false,
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-05",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/1cc9f89dcf9521e05a8c4e705283f3538bde34a0c0d1bb0fe05c1c34a140a5d5.jpg",
       "installTarget": "",
@@ -5245,13 +5695,16 @@
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/xuan-yuan-sword-7-ptbr.png",
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-05",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/63e3a9734e5e945c72ed1c1df2fb652b2c890b08ad2b63a6a589f7a8560e840a.jpg",
       "installTarget": "",
       "intro": "Aventura-te numa nova versão fantástica da China Antiga neste RPG de ação em 3D!",
       "compatibility": {},
       "assetType": "translation-package",
-      "assetId": "34be855d63e5243d493182ed4c9aa6f5"
+      "assetId": "34be855d63e5243d493182ed4c9aa6f5",
+      "size": 27834705
     },
     {
       "author": "MIL",
@@ -5280,14 +5733,17 @@
       },
       "featured": false,
       "variants": [],
+      "addedAt": "2026-04-03",
+      "updatedAt": "2026-04-05",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/d2b95883c4bf5ec3b825230287a23d9dc33c3eb37d7e9b1dc79914b642d0d780.jpg",
       "installTarget": "",
       "intro": "Conheça Yoku, o carteiro baixinho protagonista de Yoku's Island Express!",
       "assetType": "translation-package",
-      "assetId": "501d0d5bc09278b0212e9e6610318abc"
+      "assetId": "501d0d5bc09278b0212e9e6610318abc",
+      "size": 43697
     }
   ],
-  "thumbPackSha256": "sha256:f87ebb50b71246cbf2b2ba97561540edc148f16b1749802fcc98cbdb56f7155a",
+  "thumbPackSha256": "sha256:c76c2f623a2e89c7fc9a64c3d0705501fe0b63415db1140d3b0d066f139f1a99",
   "thumbPackSize": 4256379
 }
