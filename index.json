@@ -3,7 +3,7 @@
   "channel": "stable",
   "schemaVersion": "1.0",
   "catalogRevision": "2026.03.21.1",
-  "generatedAt": "2026-12-19T06:00:22Z",
+  "generatedAt": "2026-12-19T06:07:20Z",
   "deliveryBaseUrl": "https://nekkk.github.io/mil-manager-delivery/",
   "thumbPackRevision": "2026.03.21.1",
   "thumbPackAssetId": "3886943c00c0f670dd7c500004e92550",
@@ -5743,6 +5743,6 @@
       "size": 43697
     }
   ],
-  "thumbPackSha256": "sha256:3722c3c7a7998d641b55d11f7e7341a2d679f2e06fcf3148400b8993afb5b0c1",
+  "thumbPackSha256": "sha256:ee97819e878a79069ef43cec82ad3c7d1e54c30ab3dd521b9ded7940e7c78351",
   "thumbPackSize": 4261154
 }
