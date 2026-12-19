@@ -3,7 +3,7 @@
   "channel": "stable",
   "schemaVersion": "1.0",
   "catalogRevision": "2026.03.21.1",
-  "generatedAt": "2026-12-19T20:17:43Z",
+  "generatedAt": "2026-12-19T20:47:03Z",
   "deliveryBaseUrl": "https://nekkk.github.io/mil-manager-delivery/",
   "thumbPackRevision": "2026.03.21.1",
   "thumbPackAssetId": "3886943c00c0f670dd7c500004e92550",
@@ -2972,6 +2972,40 @@
       "size": 1667402592
     },
     {
+      "author": "QuessadaHouse",
+      "detailsUrl": "https://www.miltraducoes.com/post/port-pt-br-grand-theft-auto-san-andreas-the-definitive-edition",
+      "language": "pt-BR",
+      "id": "no-more-heroes-1-mil-quessadahouse",
+      "section": "translations",
+      "titleId": "0100F0400F202000",
+      "name": "No More Heroes",
+      "introPtBr": "Lute até chegar ao topo na remasterização em HD do jogo de ação que todo mundo adora!",
+      "introEnUs": "Fight your way to the top in the HD remaster of everyone's favorite assassin action game!",
+      "packageVersion": "1.2.0",
+      "contentTypes": [
+        "translation"
+      ],
+      "downloadUrl": "obf:v1:BR0YXR5bQU4KABVMXg8ZRAcOCUhaIQB3NTY4P3xVBB8mPB4CBhwWCQEXTwAuJgUYLC9nFF8vRFgjOlxqQ3wIUSdfH1RXJgguAQ",
+      "installTarget": "sd-root",
+      "coverUrl": "https://img-eshop.cdn.nintendo.net/i/c8859fcaf497dc56f0841949f02cf689642bff797130cf2e8e510400f29f81c1.jpg",
+      "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/no-more-heroes-1-mil-quessadahouse.png",
+      "featured": false,
+      "variants": [],
+      "addedAt": "2026-12-19",
+      "updatedAt": "2026-12-19",
+      "summary": "",
+      "tags": [],
+      "iconUrl": "https://img-eshop.cdn.nintendo.net/i/9ee812b6392babb4f39dfd637c721815d6a95c0ef1d0fa778428abbff62be6f2.jpg",
+      "intro": "Lute até chegar ao topo na remasterização em HD do jogo de ação que todo mundo adora!",
+      "summaryPtBr": "",
+      "summaryEnUs": "",
+      "cardUrl": "https://nekkk.github.io/mil-manager-delivery/cards/no-more-heroes-1-mil-quessadahouse.jpg",
+      "compatibility": {},
+      "assetType": "translation-package",
+      "assetId": "14d9f3f5f0107cd33af26a6ebe5dd362",
+      "size": 1491789887
+    },
+    {
       "author": "Delson",
       "detailsUrl": "https://miltraducoes.com/",
       "language": "pt-BR",
@@ -5929,6 +5963,6 @@
       "size": 43697
     }
   ],
-  "thumbPackSha256": "sha256:8d7782f49feadb2afb76d610974d5528a9aa0cffa3b81f90636ac592b7d80bfa",
-  "thumbPackSize": 4276677
+  "thumbPackSha256": "sha256:33851f0237749ff6c679da885daa8227e9876bafb236a3299acd43af0f79f9b8",
+  "thumbPackSize": 4292097
 }
