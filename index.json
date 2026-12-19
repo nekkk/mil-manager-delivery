@@ -3,7 +3,7 @@
   "channel": "stable",
   "schemaVersion": "1.0",
   "catalogRevision": "2026.03.21.1",
-  "generatedAt": "2026-12-19T20:47:03Z",
+  "generatedAt": "2026-12-19T21:43:22Z",
   "deliveryBaseUrl": "https://nekkk.github.io/mil-manager-delivery/",
   "thumbPackRevision": "2026.03.21.1",
   "thumbPackAssetId": "3886943c00c0f670dd7c500004e92550",
@@ -708,6 +708,40 @@
       "assetType": "translation-package",
       "assetId": "6f9c5b0cba05ed05e0ff26c480d14b11",
       "size": 1226037
+    },
+    {
+      "author": "Kalelzz e TriboGamer",
+      "detailsUrl": "https://www.miltraducoes.com/post/port-pt-br-borderlands-1-game-of-the-year-edition",
+      "language": "pt-BR",
+      "id": "borderlands-1-port-kalelzz-tribogame",
+      "section": "translations",
+      "titleId": "010064800F66A000",
+      "name": "Borderlands: Game of The Year Edition",
+      "introPtBr": "Lute até chegar ao topo na remasterização em HD do jogo de ação que todo mundo adora!",
+      "introEnUs": "Fight your way to the top in the HD remaster of everyone's favorite assassin action game!",
+      "packageVersion": "1.0.2",
+      "contentTypes": [
+        "translation"
+      ],
+      "downloadUrl": "obf:v1:BR0YXR5bQU4KABVMXg8ZRAcOCUhaGBxCKRsiAX9VBBcDQXgcBRo5Sgc3agIgIVpTDTccDS1URA8YRTNMP35dCiAdCFNfWTYJPw",
+      "installTarget": "sd-root",
+      "coverUrl": "https://img-eshop.cdn.nintendo.net/i/c8859fcaf497dc56f0841949f02cf689642bff797130cf2e8e510400f29f81c1.jpg",
+      "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/borderlands-1-port-kalelzz-tribogame.png",
+      "featured": false,
+      "variants": [],
+      "addedAt": "2026-12-19",
+      "updatedAt": "2026-12-19",
+      "summary": "",
+      "tags": [],
+      "iconUrl": "https://img-eshop.cdn.nintendo.net/i/8e67c09481cf36adc73e2edc0733a0726eb226b22e9b914cf3e8859564345b64.jpg",
+      "intro": "Lute até chegar ao topo na remasterização em HD do jogo de ação que todo mundo adora!",
+      "summaryPtBr": "",
+      "summaryEnUs": "",
+      "cardUrl": "https://nekkk.github.io/mil-manager-delivery/cards/borderlands-1-port-kalelzz-tribogame.jpg",
+      "compatibility": {},
+      "assetType": "translation-package",
+      "assetId": "aa3a5b650d9abcfb04864962330b4006",
+      "size": 304149660
     },
     {
       "author": "MIL",
@@ -5963,6 +5997,6 @@
       "size": 43697
     }
   ],
-  "thumbPackSha256": "sha256:33851f0237749ff6c679da885daa8227e9876bafb236a3299acd43af0f79f9b8",
-  "thumbPackSize": 4292097
+  "thumbPackSha256": "sha256:5835be1d59369158c14a1dc5ff93fc96817f17b8c22ef3e4cded9ccbae264aa8",
+  "thumbPackSize": 4307523
 }
