@@ -3,7 +3,7 @@
   "channel": "stable",
   "schemaVersion": "1.0",
   "catalogRevision": "2026.03.21.1",
-  "generatedAt": "2026-12-20T01:15:59Z",
+  "generatedAt": "2026-12-20T01:19:06Z",
   "deliveryBaseUrl": "https://nekkk.github.io/mil-manager-delivery/",
   "thumbPackRevision": "2026.03.21.1",
   "thumbPackAssetId": "3886943c00c0f670dd7c500004e92550",
@@ -3021,7 +3021,7 @@
       ],
       "downloadUrl": "obf:v1:BR0YXR5bQU4KABVMXg8ZRAcOCUhaIQB3NTY4P3xVBB8mPB4CBhwWCQEXTwAuJgUYLC9nFF8vRFgjOlxqQ3wIUSdfH1RXJgguAQ",
       "installTarget": "sd-root",
-      "coverUrl": "https://img-eshop.cdn.nintendo.net/i/c8859fcaf497dc56f0841949f02cf689642bff797130cf2e8e510400f29f81c1.jpg",
+      "coverUrl": "https://img-eshop.cdn.nintendo.net/i/ffd58e667cad903bdec4e013d76e2704c7b30140cbe8bb0f215a6118606ab581.jpg",
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/no-more-heroes-1-mil-quessadahouse.png",
       "featured": false,
       "variants": [],
@@ -5997,6 +5997,6 @@
       "size": 43697
     }
   ],
-  "thumbPackSha256": "sha256:7cf7e7c6e5475579007d403cb0dee4d94de7de7dddf31ea1e4059d77840f516b",
-  "thumbPackSize": 4324790
+  "thumbPackSha256": "sha256:abb658417cf3df1c47bfeb20814e403484cff3bf46452e1789d3156615b7f40f",
+  "thumbPackSize": 4337979
 }
