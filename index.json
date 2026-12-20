@@ -3,7 +3,7 @@
   "channel": "stable",
   "schemaVersion": "1.0",
   "catalogRevision": "2026.03.21.1",
-  "generatedAt": "2026-12-20T02:26:06Z",
+  "generatedAt": "2026-12-20T18:53:15Z",
   "deliveryBaseUrl": "https://nekkk.github.io/mil-manager-delivery/",
   "thumbPackRevision": "2026.03.21.1",
   "thumbPackAssetId": "3886943c00c0f670dd7c500004e92550",
@@ -138,13 +138,13 @@
       "contentTypes": [
         "translation"
       ],
-      "downloadUrl": "obf:v1:BR0YXR5bQU4KABVMXg8ZRAcOCUhaNhhFPw06HGZVZAAYBGJcNFxQHh8dQEkZORJSAR13BBUgaFwHBDlXHlsBLVVJXlI7DDcUSg",
+      "downloadUrl": "obf:v1:BR0YXR5bQU4KABVMXg8ZRAcOCUhaHCFGACUROXRVAVoMWkYGDi8iXgFBSBoHBycALlxsGxw9cjIoSzQUN0coClxBAlgCCB4uMw",
       "coverUrl": "https://img-eshop.cdn.nintendo.net/i/dd98886cd23c520dd46d4ad2b2ca0b4a878ab13876a9c2ffdf8706a8cd9f822b.jpg",
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/112-operator-ptbr.png",
       "featured": false,
       "variants": [],
       "addedAt": "2026-04-03",
-      "updatedAt": "2026-12-19",
+      "updatedAt": "2026-12-20",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/7ac2445014badc66a58d632d44734ffaa405131687c8a9472e910800433119de.jpg",
       "installTarget": "",
@@ -153,7 +153,7 @@
       "compatibility": {},
       "assetType": "translation-package",
       "assetId": "aa95ba45c88023d83c34a81e6778e5cd",
-      "size": 1667402592
+      "size": 498068
     },
     {
       "author": "MIL",
@@ -5997,6 +5997,6 @@
       "size": 43697
     }
   ],
-  "thumbPackSha256": "sha256:47d420d1fb07926f2dcf0cb65edff52baa8e83c6ec7efd70cb7b491ca4762dfa",
+  "thumbPackSha256": "sha256:ecb88347436d92b67316caa82472f30ec3c2735ee95327a9b2e0891485618b68",
   "thumbPackSize": 4337979
 }
