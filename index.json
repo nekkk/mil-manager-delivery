@@ -3,7 +3,7 @@
   "channel": "stable",
   "schemaVersion": "1.0",
   "catalogRevision": "2026.03.21.1",
-  "generatedAt": "2026-12-19T21:43:22Z",
+  "generatedAt": "2026-12-20T01:15:59Z",
   "deliveryBaseUrl": "https://nekkk.github.io/mil-manager-delivery/",
   "thumbPackRevision": "2026.03.21.1",
   "thumbPackAssetId": "3886943c00c0f670dd7c500004e92550",
@@ -725,7 +725,7 @@
       ],
       "downloadUrl": "obf:v1:BR0YXR5bQU4KABVMXg8ZRAcOCUhaGBxCKRsiAX9VBBcDQXgcBRo5Sgc3agIgIVpTDTccDS1URA8YRTNMP35dCiAdCFNfWTYJPw",
       "installTarget": "sd-root",
-      "coverUrl": "https://img-eshop.cdn.nintendo.net/i/c8859fcaf497dc56f0841949f02cf689642bff797130cf2e8e510400f29f81c1.jpg",
+      "coverUrl": "https://img-eshop.cdn.nintendo.net/i/0bda9607b670b30d2cd721ff2c9f78d5bf6436daee56bb0216a80313fe3e3dcf.jpg",
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/borderlands-1-port-kalelzz-tribogame.png",
       "featured": false,
       "variants": [],
@@ -5997,6 +5997,6 @@
       "size": 43697
     }
   ],
-  "thumbPackSha256": "sha256:5835be1d59369158c14a1dc5ff93fc96817f17b8c22ef3e4cded9ccbae264aa8",
-  "thumbPackSize": 4307523
+  "thumbPackSha256": "sha256:7cf7e7c6e5475579007d403cb0dee4d94de7de7dddf31ea1e4059d77840f516b",
+  "thumbPackSize": 4324790
 }
