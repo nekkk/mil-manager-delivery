@@ -3,7 +3,7 @@
   "channel": "stable",
   "schemaVersion": "1.0",
   "catalogRevision": "2026.03.21.1",
-  "generatedAt": "2026-12-21T07:33:10Z",
+  "generatedAt": "2026-12-21T07:47:31Z",
   "deliveryBaseUrl": "https://nekkk.github.io/mil-manager-delivery/",
   "thumbPackRevision": "2026.03.21.1",
   "thumbPackAssetId": "3886943c00c0f670dd7c500004e92550",
@@ -1755,6 +1755,40 @@
       "assetType": "translation-package",
       "assetId": "e3d9d39bbf6e24af513a883f712472cf",
       "size": 835303618
+    },
+    {
+      "author": "M.I.L.",
+      "detailsUrl": "https://miltraducoes.com/",
+      "language": "pt-BR",
+      "id": "final-fantasy-xx-2-hd-remaster-mil-brazilian-warrions-tribogame-manoxande-e-rodrigobergenthal",
+      "section": "translations",
+      "titleId": "0100BC300CB48000",
+      "name": "FINAL FANTASY X/X-2 HD Remaster",
+      "introEnUs": "FINAL FANTASY X/X-2 HD Remaster brings the timeless classics forward to the current generation of fans, old and new alike.",
+      "packageVersion": "1.0.0",
+      "contentTypes": [
+        "translation"
+      ],
+      "downloadUrl": "obf:v1:BR0YXR5bQU4KABVMXg8ZRAcOCUhaJRx8KiYRBGZVVCMsOkI1MjkxDwYIZkARUhhZAwN-DTc8Wj1QGy4VTmYeUA5fAxM_UxNXOw",
+      "installTarget": "sd-root",
+      "coverUrl": "https://img-eshop.cdn.nintendo.net/i/d0268be3a717ed2ded03fa77aea451e4cb0e95045ad80da3a726439fe258eb88.jpg",
+      "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/final-fantasy-xx-2-hd-remaster-mil-brazilian-warrions-tribogame-manoxande-e-rodrigobergenthal.png",
+      "featured": false,
+      "variants": [],
+      "addedAt": "2026-12-21",
+      "updatedAt": "2026-12-21",
+      "summary": "",
+      "tags": [],
+      "iconUrl": "https://img-eshop.cdn.nintendo.net/i/f3965d8ce348061d2de718722d5414515f82f674f19f75fc6e8ff52ab5fc6ccf.jpg",
+      "introPtBr": "FINAL FANTASY X/X-2 HD Remaster brings the timeless classics forward to the current generation of fans, old and new alike.",
+      "intro": "FINAL FANTASY X/X-2 HD Remaster brings the timeless classics forward to the current generation of fans, old and new alike.",
+      "summaryPtBr": "",
+      "summaryEnUs": "",
+      "cardUrl": "https://nekkk.github.io/mil-manager-delivery/cards/final-fantasy-xx-2-hd-remaster-mil-brazilian-warrions-tribogame-manoxande-e-rodrigobergenthal.jpg?v=1d2bd11aff",
+      "compatibility": {},
+      "assetType": "translation-package",
+      "assetId": "e99253ea4736431f6d26c6934cc9cdfd",
+      "size": 59551218
     },
     {
       "author": "MIL",
@@ -3765,39 +3799,6 @@
       "compatibility": {},
       "assetType": "translation-package",
       "assetId": "bfb92df37d91c7c539968582cd730c9f",
-      "size": 72965137
-    },
-    {
-      "author": "Eviltrainer",
-      "detailsUrl": "https://miltraducoes.com/",
-      "language": "pt-BR",
-      "id": "resident-evil-hd-remaster-eviltrainer-copy",
-      "section": "translations",
-      "titleId": "010050F00BC1A000",
-      "name": "Resident Evil (copy)",
-      "introPtBr": "Relive the nightmare.",
-      "introEnUs": "Relive the nightmare.",
-      "contentTypes": [
-        "translation"
-      ],
-      "downloadUrl": "obf:v1:BR0YXR5bQU4KABVMXg8ZRAcOCUhaRSVZLyUhEmRVXiUQJWZZEwcbHwpLdQlXM1oyPVRBHEYUTx9XRl5UH1slCwJKWCUMMiQyBQ",
-      "coverUrl": "https://img-eshop.cdn.nintendo.net/i/f7f8825f8345b738c83602b4ce36c0cc2ca70d5c36075d930bc6ccb8b19f5445.jpg",
-      "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/resident-evil-hd-remaster-eviltrainer-copy.png",
-      "featured": false,
-      "variants": [],
-      "addedAt": "2026-12-21",
-      "updatedAt": "2026-12-21",
-      "summary": "",
-      "tags": [],
-      "iconUrl": "https://img-eshop.cdn.nintendo.net/i/7a96d542f33d36678b5272508320bb3c0978dc28d0853790eb2fdedd22a44473.jpg",
-      "installTarget": "",
-      "intro": "Relive the nightmare.",
-      "summaryPtBr": "",
-      "summaryEnUs": "",
-      "cardUrl": "https://nekkk.github.io/mil-manager-delivery/cards/resident-evil-hd-remaster-eviltrainer-copy.jpg?v=a454449e4d",
-      "compatibility": {},
-      "assetType": "translation-package",
-      "assetId": "aa8396bacaed4c277678c22ce4c244cf",
       "size": 72965137
     },
     {
@@ -6167,6 +6168,6 @@
       "size": 43697
     }
   ],
-  "thumbPackSha256": "sha256:c260aa248ee85cd9e026c92d46606c327e814d4c4d7fe7578b94afa9f0ec7d5f",
-  "thumbPackSize": 4461557
+  "thumbPackSha256": "sha256:1fe1481984acdcf6892d3d3b8e322551c3b651fcb6e868683116bf7bb1fd9fce",
+  "thumbPackSize": 4447314
 }
