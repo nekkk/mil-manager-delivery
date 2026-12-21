@@ -3,7 +3,7 @@
   "channel": "stable",
   "schemaVersion": "1.0",
   "catalogRevision": "2026.03.21.1",
-  "generatedAt": "2026-12-21T04:57:14Z",
+  "generatedAt": "2026-12-21T05:37:41Z",
   "deliveryBaseUrl": "https://nekkk.github.io/mil-manager-delivery/",
   "thumbPackRevision": "2026.03.21.1",
   "thumbPackAssetId": "3886943c00c0f670dd7c500004e92550",
@@ -877,6 +877,40 @@
       "assetType": "translation-package",
       "assetId": "d1d4ad32eba2fc9394c60ff68379f095",
       "size": 33388014
+    },
+    {
+      "author": "M.I.L.",
+      "detailsUrl": "https://www.miltraducoes.com/post/port-pt-br-castlevania-dominus-collection",
+      "language": "pt-BR",
+      "id": "castlevania-dominus-collection-mil-wendersky-hyllian-e-solid-one",
+      "section": "translations",
+      "titleId": "0100FA501AF90000",
+      "name": "Castlevania Dominus Collection",
+      "introEnUs": "Three incredible action adventure games from the Castlevania series have finally returned, for the first time!",
+      "packageVersion": "1.3.1",
+      "contentTypes": [
+        "translation"
+      ],
+      "downloadUrl": "obf:v1:BR0YXR5bQU4KABVMXg8ZRAcOCUhaGABKA1AiE2FVAjc5WRQBTDkJBA1KVxsIER9ULQ5pIEBeSCsUMT5mMHAEXzVVXVdaWQkqFQ",
+      "installTarget": "sd-root",
+      "coverUrl": "https://img-eshop.cdn.nintendo.net/i/03971f9d9efecca6b16e7f9701bc866fd9c05375987697097ea0c401d02bcc7d.jpg",
+      "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/castlevania-dominus-collection-mil-wendersky-hyllian-e-solid-one.png",
+      "featured": false,
+      "variants": [],
+      "addedAt": "2026-12-21",
+      "updatedAt": "2026-12-21",
+      "summary": "",
+      "tags": [],
+      "iconUrl": "https://img-eshop.cdn.nintendo.net/i/3a2686c450935ea40d45d88103500b6f8dcaefd6403d486c81a40fdc162a3ae8.jpg",
+      "introPtBr": "Three incredible action adventure games from the Castlevania series have finally returned, for the first time!",
+      "intro": "Three incredible action adventure games from the Castlevania series have finally returned, for the first time!",
+      "summaryPtBr": "",
+      "summaryEnUs": "",
+      "cardUrl": "https://nekkk.github.io/mil-manager-delivery/cards/castlevania-dominus-collection-mil-wendersky-hyllian-e-solid-one.jpg?v=d3e9dc1dc9",
+      "compatibility": {},
+      "assetType": "translation-package",
+      "assetId": "33c7b2d816a3b0b73f537ef495c3733e",
+      "size": 61745833
     },
     {
       "author": "MIL",
@@ -6030,6 +6064,6 @@
       "size": 43697
     }
   ],
-  "thumbPackSha256": "sha256:8b458b396ffc95287946da8879c17e0c43bb665db7d0ff133fac6483390991a5",
-  "thumbPackSize": 4362948
+  "thumbPackSha256": "sha256:ec921c8f75327cb3bd9260d805a409a211de7f9532101321a3a100b1c481dcbe",
+  "thumbPackSize": 4396091
 }
