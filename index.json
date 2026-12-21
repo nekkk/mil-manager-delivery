@@ -3,7 +3,7 @@
   "channel": "stable",
   "schemaVersion": "1.0",
   "catalogRevision": "2026.03.21.1",
-  "generatedAt": "2026-12-21T07:10:02Z",
+  "generatedAt": "2026-12-21T07:33:10Z",
   "deliveryBaseUrl": "https://nekkk.github.io/mil-manager-delivery/",
   "thumbPackRevision": "2026.03.21.1",
   "thumbPackAssetId": "3886943c00c0f670dd7c500004e92550",
@@ -1716,6 +1716,45 @@
       "assetType": "translation-package",
       "assetId": "4a9762bf8c487862a7a79a8d28a50cd0",
       "size": 27549592
+    },
+    {
+      "author": "Rafael Quinalha e CDT",
+      "detailsUrl": "https://miltraducoes.com/",
+      "language": "pt-BR",
+      "id": "final-fantasy-tactics-tic-cdt-rafael-quinalha",
+      "section": "translations",
+      "titleId": "010038B015560000",
+      "name": "FINAL FANTASY TACTICS - The Ivalice Chronicles",
+      "introPtBr": "O RPG tático revolucionário faz seu tão aguardado retorno.",
+      "introEnUs": "The groundbreaking tactical RPG makes its long-awaited return.",
+      "packageVersion": "1.5.0",
+      "contentTypes": [
+        "translation"
+      ],
+      "downloadUrl": "obf:v1:BR0YXR5bQU4KABVMXg8ZRAcOCUhaFABnKyQ5XExVUCM9PlsqGRtWBgEBRjcFW18LAFB1RwZBdToPFQlUJQImMAFKKilfBlBSSg",
+      "installTarget": "sd-root",
+      "coverUrl": "https://img-eshop.cdn.nintendo.net/i/a79ce10127b30deb1b647f11aa85333fee47cb1237bc1b23c8a3a4ef3b1aef1a.jpg",
+      "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/final-fantasy-tactics-tic-cdt-rafael-quinalha.png",
+      "compatibility": {
+        "exactGameVersions": [
+          "1.5.0",
+          "1.5.1"
+        ]
+      },
+      "featured": false,
+      "variants": [],
+      "addedAt": "2026-12-21",
+      "updatedAt": "2026-12-21",
+      "summary": "",
+      "tags": [],
+      "iconUrl": "https://img-eshop.cdn.nintendo.net/i/7789505767ad9d916e1ad766371a9dc0cde02cd25ae6ae06c96d74a48de27161.jpg",
+      "intro": "O RPG tático revolucionário faz seu tão aguardado retorno.",
+      "summaryPtBr": "",
+      "summaryEnUs": "",
+      "cardUrl": "https://nekkk.github.io/mil-manager-delivery/cards/final-fantasy-tactics-tic-cdt-rafael-quinalha.jpg?v=f7e124ebf6",
+      "assetType": "translation-package",
+      "assetId": "e3d9d39bbf6e24af513a883f712472cf",
+      "size": 835303618
     },
     {
       "author": "MIL",
@@ -6128,6 +6167,6 @@
       "size": 43697
     }
   ],
-  "thumbPackSha256": "sha256:7f51c70a68baa0652f37a6d2512b06e4b1c7358f329442947a0a3afdc70e201f",
-  "thumbPackSize": 4430405
+  "thumbPackSha256": "sha256:c260aa248ee85cd9e026c92d46606c327e814d4c4d7fe7578b94afa9f0ec7d5f",
+  "thumbPackSize": 4461557
 }
