@@ -3,7 +3,7 @@
   "channel": "stable",
   "schemaVersion": "1.0",
   "catalogRevision": "2026.03.21.1",
-  "generatedAt": "2026-12-21T06:11:01Z",
+  "generatedAt": "2026-12-21T07:04:13Z",
   "deliveryBaseUrl": "https://nekkk.github.io/mil-manager-delivery/",
   "thumbPackRevision": "2026.03.21.1",
   "thumbPackAssetId": "3886943c00c0f670dd7c500004e92550",
@@ -1614,6 +1614,36 @@
       "assetType": "translation-package",
       "assetId": "3c5f691103259564aa9455b8a58a9ea8",
       "size": 28714790
+    },
+    {
+      "author": "M.I.L. e _Kiri_",
+      "detailsUrl": "https://miltraducoes.com/",
+      "language": "pt-BR",
+      "id": "etrian-odyssey-v1.1-hd-mil-kiri",
+      "section": "translations",
+      "titleId": "01007FC017FE2000",
+      "name": "Etrian Odyssey 1 HD",
+      "packageVersion": "1.0.3",
+      "contentTypes": [
+        "translation"
+      ],
+      "downloadUrl": "obf:v1:BR0YXR5bQU4KABVMXg8ZRAcOCUhaQBhFATIxE2ZVWxhfKW9ZLDoyCSoadElQJlsTM1FcHAgUWTgnGhtOW18qRARfFQwrAwtISg",
+      "installTarget": "sd-root",
+      "featured": false,
+      "variants": [],
+      "addedAt": "2026-12-21",
+      "updatedAt": "2026-12-21",
+      "summary": "",
+      "tags": [],
+      "introPtBr": "",
+      "introEnUs": "",
+      "intro": "",
+      "summaryPtBr": "",
+      "summaryEnUs": "",
+      "compatibility": {},
+      "assetType": "translation-package",
+      "assetId": "cbf26f0293b1261de2b870b1c5b7c866",
+      "size": 984924
     },
     {
       "author": "MIL",
@@ -6097,6 +6127,6 @@
       "size": 43697
     }
   ],
-  "thumbPackSha256": "sha256:9a6188fdfb15b89e5699098f8478a29c17c18916205a356cce416d829d2f5dbd",
-  "thumbPackSize": 4430303
+  "thumbPackSha256": "sha256:38e325b6d3ec725493413877089e1ddc372eaf5b7c5c186bc4c98122b600623c",
+  "thumbPackSize": 4430405
 }
