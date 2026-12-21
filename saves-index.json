@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-19T06:14:17Z",
+  "generatedAt": "2026-12-21T11:46:26Z",
   "generator": "MILSaveGamesAggregator",
   "catalogRevision": "2026.03.21.1",
   "deliveryBaseUrl": "https://nekkk.github.io/mil-manager-delivery/",
@@ -7940,7 +7940,7 @@
     },
     {
       "titleId": "010064800F66A000",
-      "name": "Borderlands: Game of the Year Edition",
+      "name": "Borderlands: Game of The Year Edition",
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/8e67c09481cf36adc73e2edc0733a0726eb226b22e9b914cf3e8859564345b64.jpg",
       "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/0bda9607b670b30d2cd721ff2c9f78d5bf6436daee56bb0216a80313fe3e3dcf.jpg",
       "categories": [
@@ -7960,8 +7960,8 @@
           "assetId": "b9eb51c178895a599918b2f178a9d964",
           "assetType": "save-pack",
           "relativePath": "delivery/saves/b9/eb/b9eb51c178895a599918b2f178a9d964.zip",
-          "contentHash": "sha256:1eec774f2b0735b823d44c13b2c48d5986cea9d558c4206cc72e3fdae5da4add",
-          "sha256": "sha256:1eec774f2b0735b823d44c13b2c48d5986cea9d558c4206cc72e3fdae5da4add",
+          "contentHash": "sha256:82a59da57d736c2a6264281122e4e124d1d26640546062567c388873b3e4bae1",
+          "sha256": "sha256:82a59da57d736c2a6264281122e4e124d1d26640546062567c388873b3e4bae1",
           "size": 65454,
           "origins": [
             "viren070"

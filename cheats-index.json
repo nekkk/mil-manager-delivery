@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-19T06:08:41Z",
+  "generatedAt": "2026-12-21T11:41:53Z",
   "generator": "MILCheatsAggregator",
   "catalogRevision": "2026.03.21.1",
   "deliveryBaseUrl": "https://nekkk.github.io/mil-manager-delivery/",
@@ -8,8 +8,8 @@
   "cheatsPackAssetId": "6af7dd66a917d4b655d9822d1a0fddad",
   "cheatsPackAssetType": "cheat-pack",
   "cheatsPackRelativePath": "delivery/packs/cheats/6a/6af7dd66a917d4b655d9822d1a0fddad.zip",
-  "cheatsPackSha256": "sha256:ec851ed5acd0df47251f71242f470b2649e632667f61e1da4bdc8b0ed59bdb2b",
-  "cheatsPackSize": 8465635,
+  "cheatsPackSha256": "sha256:1b5d4e936e2e9dc32f77985c7add2897437b41c63f3399ebd5b3ccf3f2a6375e",
+  "cheatsPackSize": 8497038,
   "watchedTitleIds": [],
   "sources": {
     "titledb": {
@@ -20,7 +20,7 @@
     "gbatempMirror": {
       "enabled": true,
       "priorityRank": 20,
-      "records": 3186
+      "records": 3192
     },
     "chansey": {
       "enabled": true,
@@ -12444,6 +12444,52 @@
               "lineCount": 24,
               "relativePath": "delivery/cheats/04/66/04660a9e76a5115e36227e2e9c6dca7f.txt",
               "priorityRank": 90
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titleId": "01000F1021FB0000",
+      "name": "DRAGON QUEST MONSTERS: The Withered World",
+      "iconUrl": "https://img-eshop.cdn.nintendo.net/i/1fd285c83681996b9145652094e8d7a073021b0c610e3c802936cdceff69a752.jpg",
+      "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/e43f94d70499abe451f3bc452e47d3ca85c4ba7d0d55f89a976135620c2c3e90.jpg",
+      "builds": [
+        {
+          "buildId": "0AB1F8E1ADFA5416",
+          "assetId": "21ab90423ab02b7bd667ca4d26a83f8e",
+          "assetType": "cheat-build",
+          "categories": [
+            "general"
+          ],
+          "primarySource": "gbatempMirror",
+          "sources": [
+            "gbatempMirror"
+          ],
+          "contentHash": "sha256:04b8bd178a2aeb0f8c182bae47df7907b8b5ac05195323b1ad4838cfc1660d01",
+          "cheatCount": 64,
+          "lineCount": 677,
+          "relativePath": "delivery/cheats/21/ab/21ab90423ab02b7bd667ca4d26a83f8e.txt",
+          "size": 18322,
+          "priorityRank": 20,
+          "entries": [
+            {
+              "id": "01000f1021fb0000-0ab1f8e1adfa5416-04b8bd178a2a",
+              "title": "General",
+              "assetId": "86b96fade9b97156b490039b0d305f5e",
+              "assetType": "cheat-entry",
+              "primarySource": "gbatempMirror",
+              "sources": [
+                "gbatempMirror"
+              ],
+              "categories": [
+                "general"
+              ],
+              "contentHash": "sha256:04b8bd178a2aeb0f8c182bae47df7907b8b5ac05195323b1ad4838cfc1660d01",
+              "cheatCount": 64,
+              "lineCount": 677,
+              "relativePath": "delivery/cheats/86/b9/86b96fade9b97156b490039b0d305f5e.txt",
+              "priorityRank": 20
             }
           ]
         }
@@ -38562,6 +38608,44 @@
           ]
         },
         {
+          "buildId": "A293E83E67C490D6",
+          "assetId": "eea7342161f281a6769d921324a7d1f8",
+          "assetType": "cheat-build",
+          "categories": [
+            "general"
+          ],
+          "primarySource": "gbatempMirror",
+          "sources": [
+            "gbatempMirror"
+          ],
+          "contentHash": "sha256:ae012ba9aa4d811166e6038394fbe2307a513a7f86ee90505ffe44f0370f7e8e",
+          "cheatCount": 10,
+          "lineCount": 371,
+          "relativePath": "delivery/cheats/ee/a7/eea7342161f281a6769d921324a7d1f8.txt",
+          "size": 6796,
+          "priorityRank": 20,
+          "entries": [
+            {
+              "id": "0100239015c0e000-a293e83e67c490d6-ae012ba9aa4d",
+              "title": "General",
+              "assetId": "f4d059b0e601c4f90e9b8ec1c91b5261",
+              "assetType": "cheat-entry",
+              "primarySource": "gbatempMirror",
+              "sources": [
+                "gbatempMirror"
+              ],
+              "categories": [
+                "general"
+              ],
+              "contentHash": "sha256:ae012ba9aa4d811166e6038394fbe2307a513a7f86ee90505ffe44f0370f7e8e",
+              "cheatCount": 10,
+              "lineCount": 371,
+              "relativePath": "delivery/cheats/f4/d0/f4d059b0e601c4f90e9b8ec1c91b5261.txt",
+              "priorityRank": 20
+            }
+          ]
+        },
+        {
           "buildId": "DFC4B34BD6C1BA24",
           "assetId": "54677c4b6ae75cd8c3c4085534e7421d",
           "assetType": "cheat-build",
@@ -62855,7 +62939,7 @@
     },
     {
       "titleId": "010038B015560000",
-      "name": "FINAL FANTASY TACTICS - The Ivalice Chronicles Nintendo Switch™ 2 Edition",
+      "name": "FINAL FANTASY TACTICS - The Ivalice Chronicles",
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/7789505767ad9d916e1ad766371a9dc0cde02cd25ae6ae06c96d74a48de27161.jpg",
       "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/a79ce10127b30deb1b647f11aa85333fee47cb1237bc1b23c8a3a4ef3b1aef1a.jpg",
       "builds": [
@@ -109804,6 +109888,52 @@
       ]
     },
     {
+      "titleId": "0100606026F12000",
+      "name": "FINAL FANTASY RESONANCE",
+      "iconUrl": "https://img-eshop.cdn.nintendo.net/i/2d51a6a93a2f757286097e73b72fa03fd5a02b8543a220b2a5b223ab0f93216e.jpg",
+      "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/f32f745bc141f4b1f238254f9710c4269b26e315307b3263e558b20ef2c331ac.jpg",
+      "builds": [
+        {
+          "buildId": "84E182F72EE1DA4F",
+          "assetId": "01b3653912071df9a53af24de3f9e2f8",
+          "assetType": "cheat-build",
+          "categories": [
+            "general"
+          ],
+          "primarySource": "gbatempMirror",
+          "sources": [
+            "gbatempMirror"
+          ],
+          "contentHash": "sha256:edf8a807bac85d70f51f577845f8b18943c51bf0b8b30eb3cd31090a87b926b9",
+          "cheatCount": 80,
+          "lineCount": 739,
+          "relativePath": "delivery/cheats/01/b3/01b3653912071df9a53af24de3f9e2f8.txt",
+          "size": 23946,
+          "priorityRank": 20,
+          "entries": [
+            {
+              "id": "0100606026f12000-84e182f72ee1da4f-edf8a807bac8",
+              "title": "General",
+              "assetId": "91b8444b038273fc803a786f2b62f23b",
+              "assetType": "cheat-entry",
+              "primarySource": "gbatempMirror",
+              "sources": [
+                "gbatempMirror"
+              ],
+              "categories": [
+                "general"
+              ],
+              "contentHash": "sha256:edf8a807bac85d70f51f577845f8b18943c51bf0b8b30eb3cd31090a87b926b9",
+              "cheatCount": 80,
+              "lineCount": 739,
+              "relativePath": "delivery/cheats/91/b8/91b8444b038273fc803a786f2b62f23b.txt",
+              "priorityRank": 20
+            }
+          ]
+        }
+      ]
+    },
+    {
       "titleId": "010060700AC50000",
       "name": "MARVEL ULTIMATE ALLIANCE 3: The Black Order",
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/16ff40826a3e7bbb6dd7283be1dcc7ef4f2b7cf05c6b0df33b7dc8e981d6b666.jpg",
@@ -116739,7 +116869,7 @@
     },
     {
       "titleId": "010064800F66A000",
-      "name": "Borderlands: Game of the Year Edition",
+      "name": "Borderlands: Game of The Year Edition",
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/8e67c09481cf36adc73e2edc0733a0726eb226b22e9b914cf3e8859564345b64.jpg",
       "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/0bda9607b670b30d2cd721ff2c9f78d5bf6436daee56bb0216a80313fe3e3dcf.jpg",
       "builds": [
@@ -152774,7 +152904,7 @@
     },
     {
       "titleId": "01007FC017FE2000",
-      "name": "01007FC017FE2000",
+      "name": "Etrian Odyssey 1 HD",
       "builds": [
         {
           "buildId": "36EC4F5191787C51",
@@ -201732,6 +201862,44 @@
               "priorityRank": 40
             }
           ]
+        },
+        {
+          "buildId": "FEAE83DC9E9FB34C",
+          "assetId": "3e0a8a9b210a1628da8e2d41b117690d",
+          "assetType": "cheat-build",
+          "categories": [
+            "general"
+          ],
+          "primarySource": "gbatempMirror",
+          "sources": [
+            "gbatempMirror"
+          ],
+          "contentHash": "sha256:4dfca7078e759e975ba0cded94981211575ec0ec23763be49390210a9f98c439",
+          "cheatCount": 11,
+          "lineCount": 79,
+          "relativePath": "delivery/cheats/3e/0a/3e0a8a9b210a1628da8e2d41b117690d.txt",
+          "size": 2266,
+          "priorityRank": 20,
+          "entries": [
+            {
+              "id": "0100acd0163d0000-feae83dc9e9fb34c-4dfca7078e75",
+              "title": "General",
+              "assetId": "7648572b3333f1d30ed4d5d6bcd9df81",
+              "assetType": "cheat-entry",
+              "primarySource": "gbatempMirror",
+              "sources": [
+                "gbatempMirror"
+              ],
+              "categories": [
+                "general"
+              ],
+              "contentHash": "sha256:4dfca7078e759e975ba0cded94981211575ec0ec23763be49390210a9f98c439",
+              "cheatCount": 11,
+              "lineCount": 79,
+              "relativePath": "delivery/cheats/76/48/7648572b3333f1d30ed4d5d6bcd9df81.txt",
+              "priorityRank": 20
+            }
+          ]
         }
       ]
     },
@@ -217291,6 +217459,52 @@
               "lineCount": 14,
               "relativePath": "delivery/cheats/a8/a2/a8a2dd6af297219cbf82aca06345e0c5.txt",
               "priorityRank": 40
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titleId": "0100BA4026E94000",
+      "name": "Castlevania: Belmont's Curse",
+      "iconUrl": "https://img-eshop.cdn.nintendo.net/i/54706954e3578326979186ca46898d782ea68f2b6d50ae3ca9d75c9ddf0e8c53.jpg",
+      "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/316832b5a2c5f3d34b658274354e1d1f41f81e0d51d4d3eb8cfdf95e86f89b76.jpg",
+      "builds": [
+        {
+          "buildId": "0F1169AA7D0FA452",
+          "assetId": "ea0bcf477628eb6527fe210b0e6d41e6",
+          "assetType": "cheat-build",
+          "categories": [
+            "general"
+          ],
+          "primarySource": "gbatempMirror",
+          "sources": [
+            "gbatempMirror"
+          ],
+          "contentHash": "sha256:2cd4762c0976cc98ba0c1716a5110dcd701622c6e03b066a34fc0cf815cf62d3",
+          "cheatCount": 20,
+          "lineCount": 274,
+          "relativePath": "delivery/cheats/ea/0b/ea0bcf477628eb6527fe210b0e6d41e6.txt",
+          "size": 5173,
+          "priorityRank": 20,
+          "entries": [
+            {
+              "id": "0100ba4026e94000-0f1169aa7d0fa452-2cd4762c0976",
+              "title": "General",
+              "assetId": "337c26c0c93176a970eb135d95257b97",
+              "assetType": "cheat-entry",
+              "primarySource": "gbatempMirror",
+              "sources": [
+                "gbatempMirror"
+              ],
+              "categories": [
+                "general"
+              ],
+              "contentHash": "sha256:2cd4762c0976cc98ba0c1716a5110dcd701622c6e03b066a34fc0cf815cf62d3",
+              "cheatCount": 20,
+              "lineCount": 274,
+              "relativePath": "delivery/cheats/33/7c/337c26c0c93176a970eb135d95257b97.txt",
+              "priorityRank": 20
             }
           ]
         }
@@ -294163,6 +294377,50 @@
               "lineCount": 12,
               "relativePath": "delivery/cheats/3c/f6/3cf637d803ca737381749861cca39f06.txt",
               "priorityRank": 90
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "titleId": "0AB1F8E1ADFA5416",
+      "name": "0AB1F8E1ADFA5416",
+      "builds": [
+        {
+          "buildId": "0AB1F8E1ADFA5416",
+          "assetId": "fac54e0b2c948605b105964b1695c9ad",
+          "assetType": "cheat-build",
+          "categories": [
+            "general"
+          ],
+          "primarySource": "gbatempMirror",
+          "sources": [
+            "gbatempMirror"
+          ],
+          "contentHash": "sha256:04b8bd178a2aeb0f8c182bae47df7907b8b5ac05195323b1ad4838cfc1660d01",
+          "cheatCount": 64,
+          "lineCount": 677,
+          "relativePath": "delivery/cheats/fa/c5/fac54e0b2c948605b105964b1695c9ad.txt",
+          "size": 18322,
+          "priorityRank": 20,
+          "entries": [
+            {
+              "id": "0ab1f8e1adfa5416-0ab1f8e1adfa5416-04b8bd178a2a",
+              "title": "General",
+              "assetId": "2d6cba07e4500f3f1d2f5d8538847a27",
+              "assetType": "cheat-entry",
+              "primarySource": "gbatempMirror",
+              "sources": [
+                "gbatempMirror"
+              ],
+              "categories": [
+                "general"
+              ],
+              "contentHash": "sha256:04b8bd178a2aeb0f8c182bae47df7907b8b5ac05195323b1ad4838cfc1660d01",
+              "cheatCount": 64,
+              "lineCount": 677,
+              "relativePath": "delivery/cheats/2d/6c/2d6cba07e4500f3f1d2f5d8538847a27.txt",
+              "priorityRank": 20
             }
           ]
         }
