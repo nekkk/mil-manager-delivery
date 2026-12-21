@@ -3,7 +3,7 @@
   "channel": "stable",
   "schemaVersion": "1.0",
   "catalogRevision": "2026.03.21.1",
-  "generatedAt": "2026-12-21T07:07:03Z",
+  "generatedAt": "2026-12-21T07:10:02Z",
   "deliveryBaseUrl": "https://nekkk.github.io/mil-manager-delivery/",
   "thumbPackRevision": "2026.03.21.1",
   "thumbPackAssetId": "3886943c00c0f670dd7c500004e92550",
@@ -1069,6 +1069,7 @@
       "name": "CRYMACHINA",
       "introPtBr": "Com carne tosada, em aço renascido",
       "introEnUs": "With flesh shorn, in steel reborn",
+      "packageVersion": "1.2.0",
       "contentTypes": [
         "translation"
       ],
@@ -6127,6 +6128,6 @@
       "size": 43697
     }
   ],
-  "thumbPackSha256": "sha256:ca1f58bf54833a861cd1e33d25d53b0f451abd389c011ce2afbd230227ade2eb",
+  "thumbPackSha256": "sha256:7f51c70a68baa0652f37a6d2512b06e4b1c7358f329442947a0a3afdc70e201f",
   "thumbPackSize": 4430405
 }
