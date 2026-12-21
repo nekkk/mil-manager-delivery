@@ -3,7 +3,7 @@
   "channel": "stable",
   "schemaVersion": "1.0",
   "catalogRevision": "2026.03.21.1",
-  "generatedAt": "2026-12-21T05:37:41Z",
+  "generatedAt": "2026-12-21T06:11:01Z",
   "deliveryBaseUrl": "https://nekkk.github.io/mil-manager-delivery/",
   "thumbPackRevision": "2026.03.21.1",
   "thumbPackAssetId": "3886943c00c0f670dd7c500004e92550",
@@ -1060,6 +1060,39 @@
       "size": 417952422
     },
     {
+      "author": "M.I.L. e _Kiri_",
+      "detailsUrl": "https://miltraducoes.com/",
+      "language": "pt-BR",
+      "id": "crymachina-mil-kiri",
+      "section": "translations",
+      "titleId": "010055B01AA08000",
+      "name": "CRYMACHINA",
+      "introPtBr": "Com carne tosada, em aço renascido",
+      "introEnUs": "With flesh shorn, in steel reborn",
+      "contentTypes": [
+        "translation"
+      ],
+      "downloadUrl": "obf:v1:BR0YXR5bQU4KABVMXg8ZRAcOCUhaIhhFNTURXW9VV0AdGHIfJi8IBAFDGTMrORgjCghqMhMLFD44H11VElssDjVBBRM3Lz40Sg",
+      "coverUrl": "https://img-eshop.cdn.nintendo.net/i/35adc00b67f7bb2da18d4ebc7bb8175050150a13b676ec3b03f680bc091bcc9a.jpg",
+      "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/crymachina-mil-kiri.png",
+      "featured": false,
+      "variants": [],
+      "addedAt": "2026-12-21",
+      "updatedAt": "2026-12-21",
+      "summary": "",
+      "tags": [],
+      "iconUrl": "https://img-eshop.cdn.nintendo.net/i/35925bbbcc88b0fabe6dd40e4832aa70ce348ad363890e83354629ddbc4b0b37.jpg",
+      "installTarget": "",
+      "intro": "Com carne tosada, em aço renascido",
+      "summaryPtBr": "",
+      "summaryEnUs": "",
+      "cardUrl": "https://nekkk.github.io/mil-manager-delivery/cards/crymachina-mil-kiri.jpg?v=a6cbe10308",
+      "compatibility": {},
+      "assetType": "translation-package",
+      "assetId": "797f77aeba53b13bcacc921585111b76",
+      "size": 503933
+    },
+    {
       "author": "MIL",
       "detailsUrl": "https://miltraducoes.com/",
       "language": "pt-BR",
@@ -1093,22 +1126,22 @@
       "size": 17081283
     },
     {
-      "author": "Teiarruma",
+      "author": "Port por M.I.L. original de pc Teiarruma",
       "detailsUrl": "https://miltraducoes.com/",
       "language": "pt-BR",
-      "id": "deltarune-1234-teiarruma",
+      "id": "deltarune-chapter-1-ao-5-mil-v5-1-teiarruma",
       "section": "translations",
       "titleId": "0100A0D022A68000",
       "name": "DELTARUNE",
       "introPtBr": "A próxima aventura da série UNDERTALE finalmente chegou!",
       "introEnUs": "The next adventure in the UNDERTALE series has appeared!",
-      "packageVersion": "1.04",
+      "packageVersion": "1.10",
       "contentTypes": [
         "translation"
       ],
-      "downloadUrl": "obf:v1:BR0YXR5bQU4KABVMXg8ZRAcOCUhaCy1OK1M6MXdVfyILGk4KFxokVyY6TgMtTjQFEQBpAyEiQwoEAjx9GQUEGUEUK1kqJVYGFQ",
+      "downloadUrl": "obf:v1:BR0YXR5bQU4KABVMXg8ZRAcOCUhaPlkZOCA6IWlVfBgQCVsgKT8MLwkxeUQXByxZKi9ALxYrGyEJAztDQX0jBhhsXwwmDFEdFQ",
       "coverUrl": "https://img-eshop.cdn.nintendo.net/i/69a9b5c218fe9b06f7fca6c4a1a9f7344f40ac584997a0abe772bf80281ef999.jpg",
-      "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/deltarune-1234-teiarruma.png",
+      "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/deltarune-chapter-1-ao-5-mil-v5-1-teiarruma.png",
       "compatibility": {
         "exactGameVersions": [
           "1.04"
@@ -1117,7 +1150,7 @@
       "featured": false,
       "variants": [],
       "addedAt": "2026-04-03",
-      "updatedAt": "2026-04-05",
+      "updatedAt": "2026-12-21",
       "summary": "",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/da523e5edda2c5886b781697e2b92deb0013c819d70306caf368c2bb6d836527.jpg",
@@ -1125,10 +1158,10 @@
       "intro": "A próxima aventura da série UNDERTALE finalmente chegou!",
       "summaryPtBr": "",
       "summaryEnUs": "",
-      "cardUrl": "https://nekkk.github.io/mil-manager-delivery/cards/deltarune-1234-teiarruma.jpg?v=09951db5de",
+      "cardUrl": "https://nekkk.github.io/mil-manager-delivery/cards/deltarune-chapter-1-ao-5-mil-v5-1-teiarruma.jpg?v=09951db5de",
       "assetType": "translation-package",
-      "assetId": "84eb5adb2c5496f701aa81dc721c8fa7",
-      "size": 250859037
+      "assetId": "a74cc83b34b76f5c20653bdc9618b780",
+      "size": 403027952
     },
     {
       "author": "MIL",
@@ -6064,6 +6097,6 @@
       "size": 43697
     }
   ],
-  "thumbPackSha256": "sha256:ec921c8f75327cb3bd9260d805a409a211de7f9532101321a3a100b1c481dcbe",
-  "thumbPackSize": 4396091
+  "thumbPackSha256": "sha256:9a6188fdfb15b89e5699098f8478a29c17c18916205a356cce416d829d2f5dbd",
+  "thumbPackSize": 4430303
 }
