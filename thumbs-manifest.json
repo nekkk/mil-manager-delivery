@@ -18,7 +18,7 @@
     "blood-will-be-spilled-ptbr": "blood-will-be-spilled-ptbr.png",
     "bo-path-of-teal-lotus-ptbr": "bo-path-of-teal-lotus-ptbr.png",
     "borderlands-1-port-kalelzz-tribogame": "borderlands-1-port-kalelzz-tribogame.png",
-    "borderlands-2-goty-mil-gamelab": "borderlands-2-goty-mil-gamelab.png",
+    "borderlands-2-goty-port-tribo-gamer": "borderlands-2-goty-port-tribo-gamer.png",
     "brain-show-ptbr": "brain-show-ptbr.png",
     "bubsy-paws-on-fire-ptbr": "bubsy-paws-on-fire-ptbr.png",
     "bullet-rodeo-ptbr": "bullet-rodeo-ptbr.png",
@@ -98,6 +98,7 @@
     "resident-evil-0-eviltrainer": "resident-evil-0-eviltrainer.png",
     "resident-evil-5-eviltrainer-dub": "resident-evil-5-eviltrainer-dub.png",
     "resident-evil-5-eviltrainer": "resident-evil-5-eviltrainer.png",
+    "resident-evil-hd-remaster-eviltrainer-copy": "resident-evil-hd-remaster-eviltrainer-copy.png",
     "resident-evil-hd-remaster-eviltrainer-dub": "resident-evil-hd-remaster-eviltrainer-dub.png",
     "resident-evil-hd-remaster-eviltrainer": "resident-evil-hd-remaster-eviltrainer.png",
     "reverie-sweet-as-edition-ptbr": "reverie-sweet-as-edition-ptbr.png",
@@ -163,5 +164,5 @@
     "xuan-yuan-sword-7-ptbr": "xuan-yuan-sword-7-ptbr.png",
     "yokus-island-express-ptbr": "yokus-island-express-ptbr.png"
   },
-  "packSha256": "sha256:ecb88347436d92b67316caa82472f30ec3c2735ee95327a9b2e0891485618b68"
+  "packSha256": "sha256:8b458b396ffc95287946da8879c17e0c43bb665db7d0ff133fac6483390991a5"
 }
