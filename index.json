@@ -3,7 +3,7 @@
   "channel": "stable",
   "schemaVersion": "1.0",
   "catalogRevision": "2026.03.21.1",
-  "generatedAt": "2026-12-21T11:40:40Z",
+  "generatedAt": "2026-12-24T01:02:43Z",
   "deliveryBaseUrl": "https://nekkk.github.io/mil-manager-delivery/",
   "thumbPackRevision": "2026.03.21.1",
   "thumbPackAssetId": "3886943c00c0f670dd7c500004e92550",
@@ -1624,23 +1624,26 @@
       "section": "translations",
       "titleId": "01007FC017FE2000",
       "name": "Etrian Odyssey 1 HD",
+      "introPtBr": "Crie Aventuras intermináveis",
+      "introEnUs": "Create Endless Adventure",
       "packageVersion": "1.0.3",
       "contentTypes": [
         "translation"
       ],
       "downloadUrl": "obf:v1:BR0YXR5bQU4KABVMXg8ZRAcOCUhaQBhFATIxE2ZVWxhfKW9ZLDoyCSoadElQJlsTM1FcHAgUWTgnGhtOW18qRARfFQwrAwtISg",
       "installTarget": "sd-root",
+      "coverUrl": "https://img-eshop.cdn.nintendo.net/i/68a04b9c8fb7530b4332c6d4154639d87526201f50abdbd08ff8be176b9dc325.jpg",
+      "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/etrian-odyssey-v1.1-hd-mil-kiri.png",
       "featured": false,
       "variants": [],
       "addedAt": "2026-12-21",
-      "updatedAt": "2026-12-21",
+      "updatedAt": "2026-12-23",
       "summary": "",
       "tags": [],
-      "introPtBr": "",
-      "introEnUs": "",
-      "intro": "",
+      "intro": "Crie Aventuras intermináveis",
       "summaryPtBr": "",
       "summaryEnUs": "",
+      "cardUrl": "https://nekkk.github.io/mil-manager-delivery/cards/etrian-odyssey-v1.1-hd-mil-kiri.jpg?v=67e1c8c196",
       "compatibility": {},
       "assetType": "translation-package",
       "assetId": "cbf26f0293b1261de2b870b1c5b7c866",
@@ -6168,6 +6171,6 @@
       "size": 43697
     }
   ],
-  "thumbPackSha256": "sha256:9ce3b8888f6918a62f2c58e30163a838720b025c593e7f1dba7f3f7295952d46",
-  "thumbPackSize": 4447314
+  "thumbPackSha256": "sha256:7e0ff2ddb43bd4500e36ee96cbcef9f66e4e21134157ca86396ac33384a2b830",
+  "thumbPackSize": 4480407
 }

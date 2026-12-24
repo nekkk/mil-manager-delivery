@@ -42,6 +42,7 @@
     "dust-ptbr": "dust-ptbr.png",
     "eastern-exorcist-ptbr": "eastern-exorcist-ptbr.png",
     "erra-exordium-ptbr": "erra-exordium-ptbr.png",
+    "etrian-odyssey-v1.1-hd-mil-kiri": "etrian-odyssey-v1.1-hd-mil-kiri.png",
     "everybody-1-2-switch-ptbr": "everybody-1-2-switch-ptbr.png",
     "fairy-tail-dungeons-kall": "fairy-tail-dungeons-kall.png",
     "final-fantasy-tactics-tic-cdt-rafael-quinalha": "final-fantasy-tactics-tic-cdt-rafael-quinalha.png",
@@ -167,5 +168,5 @@
     "xuan-yuan-sword-7-ptbr": "xuan-yuan-sword-7-ptbr.png",
     "yokus-island-express-ptbr": "yokus-island-express-ptbr.png"
   },
-  "packSha256": "sha256:9ce3b8888f6918a62f2c58e30163a838720b025c593e7f1dba7f3f7295952d46"
+  "packSha256": "sha256:7e0ff2ddb43bd4500e36ee96cbcef9f66e4e21134157ca86396ac33384a2b830"
 }
