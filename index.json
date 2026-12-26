@@ -3,7 +3,7 @@
   "channel": "stable",
   "schemaVersion": "1.0",
   "catalogRevision": "2026.03.21.1",
-  "generatedAt": "2026-12-24T01:02:43Z",
+  "generatedAt": "2026-12-26T03:52:21Z",
   "deliveryBaseUrl": "https://nekkk.github.io/mil-manager-delivery/",
   "thumbPackRevision": "2026.03.21.1",
   "thumbPackAssetId": "3886943c00c0f670dd7c500004e92550",
@@ -3429,18 +3429,30 @@
       "section": "translations",
       "titleId": "01006DC020DB8000",
       "name": "PATAPON 1+2 REPLAY",
-      "summary": "Traducao em portugues do Brasil para PATAPON 1+2 REPLAY, com localizacao quase completa para Switch.",
-      "contentRevision": "2025.09.23",
+      "introPtBr": "Toque os Tambores! E ferva no modo Frenesi!!!\nPATAPON é um jogo de ação e aventura no qual você usa o ritmo de 4 Tambores Místicos para comandar criaturas fofinhas e misteriosas conhecidas como Patapons.",
+      "introEnUs": "Bang Your Drums!! And Catch the Fever!!!\nPATAPON is an action adventure where players use the rhythm of 4 Mystical Drums to command cute and mysterious eyeball-like creatures known as Patapons.",
+      "summary": "Tradução em Português do Brasil para PATAPON 1+2 REPLAY, com localização completa para o seu Switch.",
+      "summaryPtBr": "Tradução em Português do Brasil para PATAPON 1+2 REPLAY, com localização completa para o seu Switch.",
+      "summaryEnUs": "Brazilian Portuguese translation for PATAPON 1+2 REPLAY, with full localization for your Switch.",
+      "contentRevision": "2026.12.25",
       "contentTypes": [
         "translation"
+      ],
+      "installTarget": "sd-root",
+      "coverUrl": "https://img-eshop.cdn.nintendo.net/i/11de7f3936b94ddc9e148e9c390b22417e090f4a10c55333dc717239f5422664.jpg",
+      "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/patapon-12-replay-ptbr.png",
+      "tags": [
+        "traducao",
+        "layeredfs"
       ],
       "variants": [
         {
           "id": "game-1.0.4",
           "label": "1.0.4",
+          "installTarget": "sd-root",
           "assetId": "4bf4a23ed7df9b37025fa94bddb0ec29",
           "assetType": "package-variant",
-          "downloadUrl": "obf:v1:BR0YXR5bQU4KABVMXg8ZRAcOCUhaPSZ7XlAgKX9VejoYA2UqFBY3DTo-GUk0WywDIBF5Oz4WbDoqFwJbPHI-GyNkPwM3KAgvFQ",
+          "downloadUrl": "obf:v1:BR0YXR5bQU4KABVMXg8ZRAcOCUhaFDoUBjkgGmlVcwc8W3kMKyFTAS08ABMlWh81FwB-WB8KZwhTRTgZAQc3KiReAxU9ORAoJw",
           "packageVersion": "1.0.4",
           "compatibility": {
             "exactGameVersions": [
@@ -3451,33 +3463,37 @@
         {
           "id": "game-1.0.6",
           "label": "1.0.6",
+          "installTarget": "sd-root",
           "assetId": "e76071516736d01308bfe99f686127f6",
           "assetType": "package-variant",
-          "downloadUrl": "obf:v1:BR0YXR5bQU4KABVMXg8ZRAcOCUhaEyJrLiAxIW9VfDdfPXUdGygJBg49RkIJTh0-CjoeQDkHeic-ADNeTnIHIzhfMjQ8Jx8VFQ",
+          "downloadUrl": "obf:v1:BR0YXR5bQU4KABVMXg8ZRAcOCUhaAwhgASI3MndVd18iGnRYCStZCUhfbkM0JjFSEAJFNApaSC47HCNiKVUkD19cIBs7N1MfFQ",
           "packageVersion": "1.0.6",
           "compatibility": {
             "exactGameVersions": [
               "1.0.6"
             ]
           }
+        },
+        {
+          "id": "game-1.0.7",
+          "label": "1.0.7",
+          "installTarget": "sd-root",
+          "assetId": "200c95c213994ae0f40eab1b749bdccd",
+          "assetType": "package-variant",
+          "downloadUrl": "obf:v1:BR0YXR5bQU4KABVMXg8ZRAcOCUhaFy5BXVEwEX9VeAoBC1cOIycYUj0YTBEtAA0vUh0UHzwuaxgABl5kR3gMWTQYDC8xNik0GQ",
+          "packageVersion": "1.0.7",
+          "compatibility": {
+            "exactGameVersions": [
+              "1.0.7"
+            ]
+          }
         }
       ],
-      "tags": [
-        "traducao",
-        "layeredfs"
-      ],
-      "addedAt": "2026-03-25",
-      "updatedAt": "2026-04-03",
       "featured": false,
-      "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/patapon-12-replay-ptbr.png",
+      "addedAt": "2026-03-25",
+      "updatedAt": "2026-12-26",
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/0de04238a85a4c5deb0a18e468c48a122bcd5050b4813938a579668a4a9685fa.jpg",
-      "coverUrl": "https://img-eshop.cdn.nintendo.net/i/11de7f3936b94ddc9e148e9c390b22417e090f4a10c55333dc717239f5422664.jpg",
-      "installTarget": "",
-      "introPtBr": "Toque os Tambores! E ferva no modo Fever!!!",
-      "introEnUs": "Bang Your Drums!! And Catch the Fever!!!",
-      "intro": "Toque os Tambores! E ferva no modo Fever!!!",
-      "summaryPtBr": "Traducao em portugues do Brasil para PATAPON 1+2 REPLAY, com localizacao quase completa para Switch.",
-      "summaryEnUs": "Traducao em portugues do Brasil para PATAPON 1+2 REPLAY, com localizacao quase completa para Switch.",
+      "intro": "Toque os Tambores! E ferva no modo Frenesi!!!\nPATAPON é um jogo de ação e aventura no qual você usa o ritmo de 4 Tambores Místicos para comandar criaturas fofinhas e misteriosas conhecidas como Patapons.",
       "cardUrl": "https://nekkk.github.io/mil-manager-delivery/cards/patapon-12-replay-ptbr.jpg?v=71676ee5a9",
       "compatibility": {},
       "assetType": "translation-package",
@@ -6171,6 +6187,6 @@
       "size": 43697
     }
   ],
-  "thumbPackSha256": "sha256:7e0ff2ddb43bd4500e36ee96cbcef9f66e4e21134157ca86396ac33384a2b830",
+  "thumbPackSha256": "sha256:95f4143f6679bb836936a27990d2e17599978f0022a53638a3389d84383717fe",
   "thumbPackSize": 4480407
 }
