@@ -3,7 +3,7 @@
   "channel": "stable",
   "schemaVersion": "1.0",
   "catalogRevision": "2026.03.21.1",
-  "generatedAt": "2026-12-26T03:52:21Z",
+  "generatedAt": "2026-12-26T17:28:53Z",
   "deliveryBaseUrl": "https://nekkk.github.io/mil-manager-delivery/",
   "thumbPackRevision": "2026.03.21.1",
   "thumbPackAssetId": "3886943c00c0f670dd7c500004e92550",
@@ -146,7 +146,6 @@
       "addedAt": "2026-04-03",
       "updatedAt": "2026-12-20",
       "tags": [],
-      "iconUrl": "https://img-eshop.cdn.nintendo.net/i/7ac2445014badc66a58d632d44734ffaa405131687c8a9472e910800433119de.jpg",
       "installTarget": "",
       "intro": "Gerencie serviços de emergência em qualquer cidade do mundo!",
       "cardUrl": "https://nekkk.github.io/mil-manager-delivery/cards/112-operator-ptbr.jpg?v=0b189fbb66",
@@ -3501,6 +3500,43 @@
       "downloadUrl": ""
     },
     {
+      "author": "M.I.L.",
+      "detailsUrl": "https://miltraducoes.com/",
+      "language": "pt-BR",
+      "id": "Phantom Brave The Lost Hero",
+      "section": "translations",
+      "titleId": "01000AE01E316000",
+      "name": "Phantom Brave: The Lost Hero",
+      "introPtBr": "Navegue para salvar o dia neste colorido RPG de estratégia! Junte-se a Marona – uma jovem talentosa com o poder de falar com Phantoms – enquanto ela atravessa o mundo oceânico de Ivoire, fornecendo ajuda aos necessitados.",
+      "introEnUs": "Set sail to save the day in this colorful strategy RPG! Join Marona – a gifted young girl with the power to speak to Phantoms – as she traverses the ocean world of Ivoire, providing aid to those in need",
+      "summary": "Aventure-se com Marona e seus amigos neste incrível RPG.\nTudo foi traduzido e revisado, incluindo inúmeras texturas para tornar ainda mais imersiva a jogatina. Manual online também foi traduzido, sendo possível acessá-lo por dentro do jogo.",
+      "summaryPtBr": "Aventure-se com Marona e seus amigos neste incrível RPG.\nTudo foi traduzido e revisado, incluindo inúmeras texturas para tornar ainda mais imersiva a jogatina. Manual online também foi traduzido, sendo possível acessá-lo por dentro do jogo.",
+      "summaryEnUs": "Embark on an adventure with Marona and her friends in this incredible RPG.\nEverything has been translated and proofread, including countless textures, to make the gameplay experience even more immersive. The online manual has also been translated and can be accessed from within the game.",
+      "contentTypes": [
+        "translation"
+      ],
+      "downloadUrl": "obf:v1:BR0YXR5bQU4KABVMXg8ZRAcOCUhaIiFrGjYpE3dVegIRH2AmKSEAXxEzdwZMNzFRLlJXOQc_ACciGRIAOX83GAFfCAQUKVQpEQ",
+      "coverUrl": "https://img-eshop.cdn.nintendo.net/i/8751c3672422c8b3455ae65c971e7894f5ee6730f0e8a7ae6703bee017070059.jpg",
+      "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/Phantom Brave The Lost Hero.png",
+      "compatibility": {
+        "exactGameVersions": [
+          "1.24"
+        ]
+      },
+      "featured": false,
+      "variants": [],
+      "addedAt": "2026-12-26",
+      "updatedAt": "2026-12-26",
+      "tags": [],
+      "iconUrl": "https://img-eshop.cdn.nintendo.net/i/a6885cebce682387bf9cfa44798cd783af7ee96d5124ee2d6af86b1d14c566d3.jpg",
+      "installTarget": "",
+      "intro": "Navegue para salvar o dia neste colorido RPG de estratégia! Junte-se a Marona – uma jovem talentosa com o poder de falar com Phantoms – enquanto ela atravessa o mundo oceânico de Ivoire, fornecendo ajuda aos necessitados.",
+      "cardUrl": "https://nekkk.github.io/mil-manager-delivery/cards/Phantom Brave The Lost Hero.jpg?v=a889f99ac4",
+      "assetType": "translation-package",
+      "assetId": "a68e29ee587bf2c2083c9300f2ee20db",
+      "size": 651117063
+    },
+    {
       "author": "Delson",
       "detailsUrl": "https://miltraducoes.com/",
       "language": "pt-BR",
@@ -6187,6 +6223,6 @@
       "size": 43697
     }
   ],
-  "thumbPackSha256": "sha256:95f4143f6679bb836936a27990d2e17599978f0022a53638a3389d84383717fe",
-  "thumbPackSize": 4480407
+  "thumbPackSha256": "sha256:dac7de7654f60fa822791a80f56c1edf0667e91264f4035f56c28d35764afa85",
+  "thumbPackSize": 4512222
 }
