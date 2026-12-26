@@ -4,7 +4,6 @@
   "imageSize": 110,
   "entries": {
     "112-operator-ptbr": "112-operator-ptbr.png",
-    "Phantom Brave The Lost Hero": "Phantom Brave The Lost Hero.png",
     "adventure-time-pirates-enchiridion-ptbr": "adventure-time-pirates-enchiridion-ptbr.png",
     "agatha-christie-death-on-the-nile-ptbr": "agatha-christie-death-on-the-nile-ptbr.png",
     "and-roger-ptbr": "and-roger-ptbr.png",
@@ -94,6 +93,7 @@
     "paper-mario-the-thousand-year-door-ptbr": "paper-mario-the-thousand-year-door-ptbr.png",
     "parry-nightmare-delson": "parry-nightmare-delson.png",
     "patapon-12-replay-ptbr": "patapon-12-replay-ptbr.png",
+    "phantom-brave-the-lost-hero-ptbr": "phantom-brave-the-lost-hero-ptbr.png",
     "pilo-and-the-holobook-delson": "pilo-and-the-holobook-delson.png",
     "police-stories-ptbr": "police-stories-ptbr.png",
     "potionomics-masterwork-edition-ptbr": "potionomics-masterwork-edition-ptbr.png",
@@ -169,5 +169,5 @@
     "xuan-yuan-sword-7-ptbr": "xuan-yuan-sword-7-ptbr.png",
     "yokus-island-express-ptbr": "yokus-island-express-ptbr.png"
   },
-  "packSha256": "sha256:3ecee046183be60cd451dbbc4ac1d60f72a7f8d2682fba2ff77186fb10fbdf61"
+  "packSha256": "sha256:6703586b307bda7cc366b4d0b095d99288639f32c41e4f777ee21839938f4357"
 }

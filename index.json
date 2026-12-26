@@ -3,7 +3,7 @@
   "channel": "stable",
   "schemaVersion": "1.0",
   "catalogRevision": "2026.03.21.1",
-  "generatedAt": "2026-12-26T17:32:06Z",
+  "generatedAt": "2026-12-26T18:30:09Z",
   "deliveryBaseUrl": "https://nekkk.github.io/mil-manager-delivery/",
   "thumbPackRevision": "2026.03.21.1",
   "thumbPackAssetId": "3886943c00c0f670dd7c500004e92550",
@@ -3504,7 +3504,7 @@
       "author": "M.I.L.",
       "detailsUrl": "https://www.miltraducoes.com/post/tradu%C3%A7%C3%A3o-pt-br-phantom-brave-the-lost-hero",
       "language": "pt-BR",
-      "id": "Phantom Brave The Lost Hero",
+      "id": "phantom-brave-the-lost-hero-ptbr",
       "section": "translations",
       "titleId": "01000AE01E316000",
       "name": "Phantom Brave: The Lost Hero",
@@ -3519,7 +3519,7 @@
       "downloadUrl": "obf:v1:BR0YXR5bQU4KABVMXg8ZRAcOCUhaIiFrGjYpE3dVegIRH2AmKSEAXxEzdwZMNzFRLlJXOQc_ACciGRIAOX83GAFfCAQUKVQpEQ",
       "installTarget": "sd-root",
       "coverUrl": "https://img-eshop.cdn.nintendo.net/i/8751c3672422c8b3455ae65c971e7894f5ee6730f0e8a7ae6703bee017070059.jpg",
-      "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/Phantom Brave The Lost Hero.png",
+      "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/phantom-brave-the-lost-hero-ptbr.png",
       "compatibility": {
         "exactGameVersions": [
           "1.24"
@@ -3532,9 +3532,9 @@
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/a6885cebce682387bf9cfa44798cd783af7ee96d5124ee2d6af86b1d14c566d3.jpg",
       "intro": "Navegue para salvar o dia neste colorido RPG de estratégia! Junte-se a Marona – uma jovem talentosa com o poder de falar com Phantoms – enquanto ela atravessa o mundo oceânico de Ivoire, fornecendo ajuda aos necessitados.",
-      "cardUrl": "https://nekkk.github.io/mil-manager-delivery/cards/Phantom Brave The Lost Hero.jpg?v=a889f99ac4",
+      "cardUrl": "https://nekkk.github.io/mil-manager-delivery/cards/phantom-brave-the-lost-hero-ptbr.jpg?v=a889f99ac4",
       "assetType": "translation-package",
-      "assetId": "a68e29ee587bf2c2083c9300f2ee20db",
+      "assetId": "6b253fadbac20dca7a56107824fcae6a",
       "size": 651117063
     },
     {
@@ -6224,6 +6224,6 @@
       "size": 43697
     }
   ],
-  "thumbPackSha256": "sha256:3ecee046183be60cd451dbbc4ac1d60f72a7f8d2682fba2ff77186fb10fbdf61",
-  "thumbPackSize": 4512222
+  "thumbPackSha256": "sha256:6703586b307bda7cc366b4d0b095d99288639f32c41e4f777ee21839938f4357",
+  "thumbPackSize": 4512217
 }
