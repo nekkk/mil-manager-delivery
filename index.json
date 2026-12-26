@@ -3,7 +3,7 @@
   "channel": "stable",
   "schemaVersion": "1.0",
   "catalogRevision": "2026.03.21.1",
-  "generatedAt": "2026-12-26T18:30:09Z",
+  "generatedAt": "2026-12-26T20:11:19Z",
   "deliveryBaseUrl": "https://nekkk.github.io/mil-manager-delivery/",
   "thumbPackRevision": "2026.03.21.1",
   "thumbPackAssetId": "3886943c00c0f670dd7c500004e92550",
@@ -3452,7 +3452,7 @@
           "installTarget": "sd-root",
           "assetId": "4bf4a23ed7df9b37025fa94bddb0ec29",
           "assetType": "package-variant",
-          "downloadUrl": "obf:v1:BR0YXR5bQU4KABVMXg8ZRAcOCUhaFDoUBjkgGmlVcwc8W3kMKyFTAS08ABMlWh81FwB-WB8KZwhTRTgZAQc3KiReAxU9ORAoJw",
+          "downloadUrl": "obf:v1:BR0YXR5bQU4KABVMXg8ZRAcOCUhaRSZJPDkiXGZVADogP0VZOxorKT0nXkEMVhgsVQ9OQjgCfCQ2Olt-GlkZBVh7JzNfCQscBQ",
           "packageVersion": "1.0.4",
           "compatibility": {
             "exactGameVersions": [
@@ -3466,7 +3466,7 @@
           "installTarget": "sd-root",
           "assetId": "e76071516736d01308bfe99f686127f6",
           "assetType": "package-variant",
-          "downloadUrl": "obf:v1:BR0YXR5bQU4KABVMXg8ZRAcOCUhaAwhgASI3MndVd18iGnRYCStZCUhfbkM0JjFSEAJFNApaSC47HCNiKVUkD19cIBs7N1MfFQ",
+          "downloadUrl": "obf:v1:BR0YXR5bQU4KABVMXg8ZRAcOCUhaISljGlMpMmFVQgMtKhQ6OAwsEiszbEJRUg0XHioUIzhfGAMNOARLHH5bACAaNFccFD0tOw",
           "packageVersion": "1.0.6",
           "compatibility": {
             "exactGameVersions": [
@@ -3480,7 +3480,7 @@
           "installTarget": "sd-root",
           "assetId": "200c95c213994ae0f40eab1b749bdccd",
           "assetType": "package-variant",
-          "downloadUrl": "obf:v1:BR0YXR5bQU4KABVMXg8ZRAcOCUhaFy5BXVEwEX9VeAoBC1cOIycYUj0YTBEtAA0vUh0UHzwuaxgABl5kR3gMWTQYDC8xNik0GQ",
+          "downloadUrl": "obf:v1:BR0YXR5bQU4KABVMXg8ZRAcOCUhaQSJ7XiUqBGxVYzQOJW4sB19XPiQ1XiAsDS8OK1d-DF8lGi4VRgBmOGYkIlxcKCwFIwUiNw",
           "packageVersion": "1.0.7",
           "compatibility": {
             "exactGameVersions": [
@@ -6224,6 +6224,6 @@
       "size": 43697
     }
   ],
-  "thumbPackSha256": "sha256:6703586b307bda7cc366b4d0b095d99288639f32c41e4f777ee21839938f4357",
+  "thumbPackSha256": "sha256:f07fc80566aa48624d14a73ec1d32bcb2119713f49720c94332af65871de99fb",
   "thumbPackSize": 4512217
 }
