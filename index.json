@@ -3,7 +3,7 @@
   "channel": "stable",
   "schemaVersion": "1.0",
   "catalogRevision": "2026.03.21.1",
-  "generatedAt": "2026-12-26T20:11:19Z",
+  "generatedAt": "2026-12-27T11:02:48Z",
   "deliveryBaseUrl": "https://nekkk.github.io/mil-manager-delivery/",
   "thumbPackRevision": "2026.03.21.1",
   "thumbPackAssetId": "3886943c00c0f670dd7c500004e92550",
@@ -3409,9 +3409,9 @@
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/627ea817414104047263834e5fa1a074802dadb093fc0ddb7f81b815f868a54e.jpg",
       "coverUrl": "https://img-eshop.cdn.nintendo.net/i/319dc0ae26ef5fc00eb63f1b58c198da4153ea43212cb5083b21f80af070f040.jpg",
       "installTarget": "",
-      "introPtBr": "Easy to pick up, and hard to put down! \nParry Nightmare is a one-of-a-kind \"parry heaven\" action game where the best offense is a good defense!",
-      "introEnUs": "Easy to pick up, and hard to put down! \nParry Nightmare is a one-of-a-kind \"parry heaven\" action game where the best offense is a good defense!",
-      "intro": "Easy to pick up, and hard to put down! \nParry Nightmare is a one-of-a-kind \"parry heaven\" action game where the best offense is a good defense!",
+      "introPtBr": "Easy to pick up, and hard to put down!\nParry Nightmare is a one-of-a-kind \"parry heaven\" action game where the best offense is a good defense!",
+      "introEnUs": "Easy to pick up, and hard to put down!\nParry Nightmare is a one-of-a-kind \"parry heaven\" action game where the best offense is a good defense!",
+      "intro": "Easy to pick up, and hard to put down!\nParry Nightmare is a one-of-a-kind \"parry heaven\" action game where the best offense is a good defense!",
       "summaryPtBr": "",
       "summaryEnUs": "",
       "cardUrl": "https://nekkk.github.io/mil-manager-delivery/cards/parry-nightmare-delson.jpg?v=05fb572d8d",
@@ -6224,6 +6224,6 @@
       "size": 43697
     }
   ],
-  "thumbPackSha256": "sha256:f07fc80566aa48624d14a73ec1d32bcb2119713f49720c94332af65871de99fb",
+  "thumbPackSha256": "sha256:2eb07376887a11beb104a66e5bc7ade9c3fbb21cba018c1ba8eccc23cbcc6fdf",
   "thumbPackSize": 4512217
 }

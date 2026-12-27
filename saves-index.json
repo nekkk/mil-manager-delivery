@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-21T11:46:26Z",
+  "generatedAt": "2026-12-27T11:06:57Z",
   "generator": "MILSaveGamesAggregator",
   "catalogRevision": "2026.03.21.1",
   "deliveryBaseUrl": "https://nekkk.github.io/mil-manager-delivery/",
@@ -17752,9 +17752,9 @@
     },
     {
       "titleId": "0100BEE017FC0000",
-      "name": "Just Dance©",
-      "iconUrl": "https://img-eshop.cdn.nintendo.net/i/843adf7e6e736b2e1e2c8b01176e98812f9fe4cab4868f87b0e9e1c923046617.jpg",
-      "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/d7210e2713de1d4af173ffa51a046af2e58676b1eb9f9fcf0de1c1510eada9e7.jpg",
+      "name": "Experiência Grátis do Just Dance - Edição Nintendo Switch™ 2",
+      "iconUrl": "https://img-eshop.cdn.nintendo.net/i/bc633fa71bc53c7b20eb4c0a871a688e7d716d31a733fb2ca15ca65f266868ef.jpg",
+      "bannerUrl": "https://img-eshop.cdn.nintendo.net/i/4bfd41129888d78e92ed4acb0445322fc03ed63fea86a04c1270ee9586c2e497.jpg",
       "categories": [
         "other"
       ],
@@ -17772,9 +17772,9 @@
           "assetId": "f536953ee3ee10f621b16b04912fe572",
           "assetType": "save-pack",
           "relativePath": "delivery/saves/f5/36/f536953ee3ee10f621b16b04912fe572.zip",
-          "contentHash": "sha256:1df9cc377dec1e8affcabb1f2d0565e2727407eded292536a6152fe810270fec",
-          "sha256": "sha256:1df9cc377dec1e8affcabb1f2d0565e2727407eded292536a6152fe810270fec",
-          "size": 1379,
+          "contentHash": "sha256:b48e5b9b5f7270a25c3880d11fe49480b5eab17a02c2ba99089790bbcf5cbd9e",
+          "sha256": "sha256:b48e5b9b5f7270a25c3880d11fe49480b5eab17a02c2ba99089790bbcf5cbd9e",
+          "size": 1487,
           "origins": [
             "viren070"
           ]
