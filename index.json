@@ -3,7 +3,7 @@
   "channel": "stable",
   "schemaVersion": "1.0",
   "catalogRevision": "2026.03.21.1",
-  "generatedAt": "2026-12-27T11:02:48Z",
+  "generatedAt": "2026-12-28T03:47:10Z",
   "deliveryBaseUrl": "https://nekkk.github.io/mil-manager-delivery/",
   "thumbPackRevision": "2026.03.21.1",
   "thumbPackAssetId": "3886943c00c0f670dd7c500004e92550",
@@ -3516,7 +3516,7 @@
       "contentTypes": [
         "translation"
       ],
-      "downloadUrl": "obf:v1:BR0YXR5bQU4KABVMXg8ZRAcOCUhaIiFrGjYpE3dVegIRH2AmKSEAXxEzdwZMNzFRLlJXOQc_ACciGRIAOX83GAFfCAQUKVQpEQ",
+      "downloadUrl": "obf:v1:BR0YXR5bQU4KABVMXg8ZRAcOCUhaNiFeChYnKG9VewleBVosJS9VEigTRkEvJBosFkheHgYlZ1ooFgpOOGkGAg1qN1JcNFQDPw",
       "installTarget": "sd-root",
       "coverUrl": "https://img-eshop.cdn.nintendo.net/i/8751c3672422c8b3455ae65c971e7894f5ee6730f0e8a7ae6703bee017070059.jpg",
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/phantom-brave-the-lost-hero-ptbr.png",
@@ -3528,14 +3528,14 @@
       "featured": false,
       "variants": [],
       "addedAt": "2026-12-26",
-      "updatedAt": "2026-12-26",
+      "updatedAt": "2026-12-28",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/a6885cebce682387bf9cfa44798cd783af7ee96d5124ee2d6af86b1d14c566d3.jpg",
       "intro": "Navegue para salvar o dia neste colorido RPG de estratégia! Junte-se a Marona – uma jovem talentosa com o poder de falar com Phantoms – enquanto ela atravessa o mundo oceânico de Ivoire, fornecendo ajuda aos necessitados.",
       "cardUrl": "https://nekkk.github.io/mil-manager-delivery/cards/phantom-brave-the-lost-hero-ptbr.jpg?v=a889f99ac4",
       "assetType": "translation-package",
       "assetId": "6b253fadbac20dca7a56107824fcae6a",
-      "size": 651117063
+      "size": 658883202
     },
     {
       "author": "Delson",
@@ -6224,6 +6224,6 @@
       "size": 43697
     }
   ],
-  "thumbPackSha256": "sha256:2eb07376887a11beb104a66e5bc7ade9c3fbb21cba018c1ba8eccc23cbcc6fdf",
+  "thumbPackSha256": "sha256:c5d9efb31c3911288e68266cd4e45a864ca4dfa0c040edc5784d488e696756ca",
   "thumbPackSize": 4512217
 }
