@@ -3,7 +3,7 @@
   "channel": "stable",
   "schemaVersion": "1.0",
   "catalogRevision": "2026.03.21.1",
-  "generatedAt": "2026-12-29T07:06:17Z",
+  "generatedAt": "2026-12-29T07:09:28Z",
   "deliveryBaseUrl": "https://nekkk.github.io/mil-manager-delivery/",
   "thumbPackRevision": "2026.03.21.1",
   "thumbPackAssetId": "3886943c00c0f670dd7c500004e92550",
@@ -1525,6 +1525,7 @@
         "translation"
       ],
       "downloadUrl": "obf:v1:BR0YXR5bQU4KABVMXg8ZRAcOCUhaGwtKPlE5InlVZwsRQXIZKA0oCw8AZz9YWi4ZMzRhRBgoWwUgKlhHMFM4Pjl5FDlcJyoBMw",
+      "installTarget": "sd-root",
       "coverUrl": "https://img-eshop.cdn.nintendo.net/i/59c6bf45bec060c2b790acad61cbb51785b2824971c70423f9f0c43712a5295c.jpg",
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/dusk-diver-1-kay-mil.png",
       "featured": false,
@@ -1534,7 +1535,6 @@
       "summary": "",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/ad94a925b9dd3161044413eee7a9858d7e62a5300426f3fb10199a7df40d9d37.jpg",
-      "installTarget": "",
       "intro": "A vibrant anime/action RPG with action-orientated combat in a unique Taipei setting.",
       "summaryPtBr": "",
       "summaryEnUs": "",
@@ -2117,6 +2117,7 @@
         "translation"
       ],
       "downloadUrl": "obf:v1:BR0YXR5bQU4KABVMXg8ZRAcOCUhaFFRsKQk6BGFVeA5aORU_ES0TVQ1KdS9VGQ04ABNvNCEFZD0sJB9KEkMfPy9APyQ8LjcrMw",
+      "installTarget": "sd-root",
       "coverUrl": "https://img-eshop.cdn.nintendo.net/i/39d52fc510464498ee2c40c297ca8aa96e40454e27a3bc7ae0a6feaa9c4f41a6.jpg",
       "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/harvest-moon-the-winds-of-anthos-mil-v0.2.png",
       "featured": false,
@@ -2126,7 +2127,6 @@
       "summary": "",
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/61770f9335ac67ec7d6858adfcfbcfa18ac749bdeebaf2469822ae2d69d33a95.jpg",
-      "installTarget": "",
       "intro": "Explora o fantástico mundo de Anthos!",
       "summaryPtBr": "",
       "summaryEnUs": "",
@@ -6292,6 +6292,6 @@
       "size": 43697
     }
   ],
-  "thumbPackSha256": "sha256:d45473c9e1f213caace7dd7c00d9a28cf8a65eb21067f4a43bdc536ffae7efe8",
+  "thumbPackSha256": "sha256:6180fb1807c6a5c883a997c4b80bf79444a3098eb8f5a1bcecb6b72c2ad4780b",
   "thumbPackSize": 4570067
 }
