@@ -3,7 +3,7 @@
   "channel": "stable",
   "schemaVersion": "1.0",
   "catalogRevision": "2026.03.21.1",
-  "generatedAt": "2026-12-29T07:09:28Z",
+  "generatedAt": "2026-12-29T07:15:34Z",
   "deliveryBaseUrl": "https://nekkk.github.io/mil-manager-delivery/",
   "thumbPackRevision": "2026.03.21.1",
   "thumbPackAssetId": "3886943c00c0f670dd7c500004e92550",
@@ -2723,6 +2723,40 @@
       "assetType": "translation-package",
       "assetId": "70984705e7915fff1c7c2d01f27db51f",
       "downloadUrl": ""
+    },
+    {
+      "author": "M.I.L. e André Tavares",
+      "detailsUrl": "https://miltraducoes.com/",
+      "language": "pt-BR",
+      "id": "legacy-of-kain-soul-reaver-2-remastered-mil-traduções-andré-tavares-dub",
+      "section": "translations",
+      "titleId": "010079901C898000",
+      "name": "Legacy of Kain™ Soul Reaver 1&2 Remastered",
+      "introPtBr": "Viva o conflito épico de Kain e Raziel na forma original ou com gráficos remasterizados.",
+      "introEnUs": "Experience the epic conflict of Kain and Raziel in original form or with remastered graphics.",
+      "packageVersion": "1.0.3",
+      "contentTypes": [
+        "dub"
+      ],
+      "downloadUrl": "obf:v1:BR0YXR5bQU4KABVMXg8ZRAcOCUhaQAAZKAs3OmdVdzIYAWQyCSkbOA5FayErClwuDjRXBRUqFR8yOCBVJkVeBxwfAlY3NzY1Iw",
+      "coverUrl": "https://img-eshop.cdn.nintendo.net/i/96672de15064fbf98036660c15c1a03fd5dfad6c2c60f3898fb659cfb67f7821.jpg",
+      "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/legacy-of-kain-soul-reaver-2-remastered-mil-tradu%C3%A7%C3%B5es-andr%C3%A9-tavares-dub.png",
+      "featured": false,
+      "variants": [],
+      "addedAt": "2026-12-29",
+      "updatedAt": "2026-12-29",
+      "summary": "",
+      "tags": [],
+      "iconUrl": "https://img-eshop.cdn.nintendo.net/i/b2cf4506bf25c4bb19a2c1213c76840b09b5685c4a892485f2be0ac1ea398ebb.jpg",
+      "installTarget": "",
+      "intro": "Viva o conflito épico de Kain e Raziel na forma original ou com gráficos remasterizados.",
+      "summaryPtBr": "",
+      "summaryEnUs": "",
+      "cardUrl": "https://nekkk.github.io/mil-manager-delivery/cards/legacy-of-kain-soul-reaver-2-remastered-mil-tradu%C3%A7%C3%B5es-andr%C3%A9-tavares-dub.jpg?v=3bbb9a9fc9",
+      "compatibility": {},
+      "assetType": "translation-package",
+      "assetId": "f863b8bc839311ee326dbba3ee87453a",
+      "size": 58273135
     },
     {
       "author": "MIL",
@@ -6292,6 +6326,6 @@
       "size": 43697
     }
   ],
-  "thumbPackSha256": "sha256:6180fb1807c6a5c883a997c4b80bf79444a3098eb8f5a1bcecb6b72c2ad4780b",
-  "thumbPackSize": 4570067
+  "thumbPackSha256": "sha256:7249aeaf1ea31dc9781ee49837e71bc11b37cfd34ed1d602e5bf7c1709c3390e",
+  "thumbPackSize": 4594478
 }
