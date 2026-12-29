@@ -3,7 +3,7 @@
   "channel": "stable",
   "schemaVersion": "1.0",
   "catalogRevision": "2026.03.21.1",
-  "generatedAt": "2026-12-29T07:18:52Z",
+  "generatedAt": "2026-12-29T07:30:04Z",
   "deliveryBaseUrl": "https://nekkk.github.io/mil-manager-delivery/",
   "thumbPackRevision": "2026.03.21.1",
   "thumbPackAssetId": "3886943c00c0f670dd7c500004e92550",
@@ -2903,6 +2903,40 @@
       "assetType": "translation-package",
       "assetId": "ea80fa18bfa229b6b85e68de0304d5f5",
       "size": 25245339
+    },
+    {
+      "author": "M.I.L. Draculaura e AZTEKA",
+      "detailsUrl": "https://miltraducoes.com/",
+      "language": "pt-BR",
+      "id": "little-witch-in-the-woods-mil-draculaura-azteka",
+      "section": "translations",
+      "titleId": "010057D02461E000",
+      "name": "Little Witch in the Woods",
+      "introPtBr": "Comece uma vida aconchegante de aprendiz de bruxa na floresta com Ellie.",
+      "introEnUs": "Begin a cozy apprentice witch life in the woods with Ellie.",
+      "packageVersion": "7.2.1.0",
+      "contentTypes": [
+        "translation"
+      ],
+      "downloadUrl": "obf:v1:BR0YXR5bQU4KABVMXg8ZRAcOCUhaG11VNQoqKk9VfgUqWhUcNS8pUhw2bwdXUSUsNy5mBkdbYCdUITpYT38uDxVoXj46IyNRPw",
+      "installTarget": "sd-root",
+      "coverUrl": "https://img-eshop.cdn.nintendo.net/i/f5413564bd8e1c46b980c17e277b325d2de063eb4e645e544c48cf887a6e46c0.jpg",
+      "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/little-witch-in-the-woods-mil-draculaura-azteka.png",
+      "featured": false,
+      "variants": [],
+      "addedAt": "2026-12-29",
+      "updatedAt": "2026-12-29",
+      "summary": "",
+      "tags": [],
+      "iconUrl": "https://img-eshop.cdn.nintendo.net/i/4ac4b2607516138df0cc9447be1c818c7d77e511734675bc8f5111824dc4426a.jpg",
+      "intro": "Comece uma vida aconchegante de aprendiz de bruxa na floresta com Ellie.",
+      "summaryPtBr": "",
+      "summaryEnUs": "",
+      "cardUrl": "https://nekkk.github.io/mil-manager-delivery/cards/little-witch-in-the-woods-mil-draculaura-azteka.jpg?v=2e2b69b361",
+      "compatibility": {},
+      "assetType": "translation-package",
+      "assetId": "23c010bf1951bb1bb42ec0f60363ccaa",
+      "size": 47258880
     },
     {
       "author": "MIL",
@@ -6326,6 +6360,6 @@
       "size": 43697
     }
   ],
-  "thumbPackSha256": "sha256:3ebdbcb3c86fde161007814ca0ba82ca373eea5b1811eb4c2c593d1e00c20155",
-  "thumbPackSize": 4594478
+  "thumbPackSha256": "sha256:37eb92aad70246f7695a92f7c7ae7ad02a39f465729f1d81d7bcf312459baf89",
+  "thumbPackSize": 4626763
 }
