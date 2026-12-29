@@ -3,7 +3,7 @@
   "channel": "stable",
   "schemaVersion": "1.0",
   "catalogRevision": "2026.03.21.1",
-  "generatedAt": "2026-12-29T06:38:14Z",
+  "generatedAt": "2026-12-29T07:06:17Z",
   "deliveryBaseUrl": "https://nekkk.github.io/mil-manager-delivery/",
   "thumbPackRevision": "2026.03.21.1",
   "thumbPackAssetId": "3886943c00c0f670dd7c500004e92550",
@@ -1518,23 +1518,23 @@
       "section": "translations",
       "titleId": "0100B2B00E7AA000",
       "name": "Dusk Diver",
+      "introPtBr": "A vibrant anime/action RPG with action-orientated combat in a unique Taipei setting.",
+      "introEnUs": "A vibrant anime/action RPG with action-orientated combat in a unique Taipei setting.",
       "packageVersion": "1.0.6",
       "contentTypes": [
         "translation"
       ],
       "downloadUrl": "obf:v1:BR0YXR5bQU4KABVMXg8ZRAcOCUhaGwtKPlE5InlVZwsRQXIZKA0oCw8AZz9YWi4ZMzRhRBgoWwUgKlhHMFM4Pjl5FDlcJyoBMw",
+      "coverUrl": "https://img-eshop.cdn.nintendo.net/i/59c6bf45bec060c2b790acad61cbb51785b2824971c70423f9f0c43712a5295c.jpg",
+      "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/dusk-diver-1-kay-mil.png",
       "featured": false,
       "variants": [],
       "addedAt": "2026-12-29",
       "updatedAt": "2026-12-29",
       "summary": "",
       "tags": [],
-      "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/dusk-diver-1-kay-mil.png",
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/ad94a925b9dd3161044413eee7a9858d7e62a5300426f3fb10199a7df40d9d37.jpg",
-      "coverUrl": "https://img-eshop.cdn.nintendo.net/i/59c6bf45bec060c2b790acad61cbb51785b2824971c70423f9f0c43712a5295c.jpg",
       "installTarget": "",
-      "introPtBr": "A vibrant anime/action RPG with action-orientated combat in a unique Taipei setting.",
-      "introEnUs": "A vibrant anime/action RPG with action-orientated combat in a unique Taipei setting.",
       "intro": "A vibrant anime/action RPG with action-orientated combat in a unique Taipei setting.",
       "summaryPtBr": "",
       "summaryEnUs": "",
@@ -2101,6 +2101,40 @@
       "assetType": "translation-package",
       "assetId": "1a0d01dc733bce9cf2e976ddbb0bfe5e",
       "size": 1952092
+    },
+    {
+      "author": "M.I.L.",
+      "detailsUrl": "https://miltraducoes.com/",
+      "language": "pt-BR",
+      "id": "harvest-moon-the-winds-of-anthos-mil-v0.2",
+      "section": "translations",
+      "titleId": "0100EAB0183F4000",
+      "name": "Harvest Moon: The Winds of Anthos",
+      "introPtBr": "Explora o fantástico mundo de Anthos!",
+      "introEnUs": "Explore the Amazing World of Anthos!",
+      "packageVersion": "1.4.3",
+      "contentTypes": [
+        "translation"
+      ],
+      "downloadUrl": "obf:v1:BR0YXR5bQU4KABVMXg8ZRAcOCUhaFFRsKQk6BGFVeA5aORU_ES0TVQ1KdS9VGQ04ABNvNCEFZD0sJB9KEkMfPy9APyQ8LjcrMw",
+      "coverUrl": "https://img-eshop.cdn.nintendo.net/i/39d52fc510464498ee2c40c297ca8aa96e40454e27a3bc7ae0a6feaa9c4f41a6.jpg",
+      "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/harvest-moon-the-winds-of-anthos-mil-v0.2.png",
+      "featured": false,
+      "variants": [],
+      "addedAt": "2026-12-29",
+      "updatedAt": "2026-12-29",
+      "summary": "",
+      "tags": [],
+      "iconUrl": "https://img-eshop.cdn.nintendo.net/i/61770f9335ac67ec7d6858adfcfbcfa18ac749bdeebaf2469822ae2d69d33a95.jpg",
+      "installTarget": "",
+      "intro": "Explora o fantástico mundo de Anthos!",
+      "summaryPtBr": "",
+      "summaryEnUs": "",
+      "cardUrl": "https://nekkk.github.io/mil-manager-delivery/cards/harvest-moon-the-winds-of-anthos-mil-v0.2.jpg?v=07c5619d50",
+      "compatibility": {},
+      "assetType": "translation-package",
+      "assetId": "2680e53c5ae0857d33cd6831fd6fd285",
+      "size": 495248
     },
     {
       "author": "MIL",
@@ -6258,6 +6292,6 @@
       "size": 43697
     }
   ],
-  "thumbPackSha256": "sha256:9e9a19365f515de25230342bd693a573882df6b510c72cc5b8815593b60a9925",
-  "thumbPackSize": 4544221
+  "thumbPackSha256": "sha256:d45473c9e1f213caace7dd7c00d9a28cf8a65eb21067f4a43bdc536ffae7efe8",
+  "thumbPackSize": 4570067
 }
