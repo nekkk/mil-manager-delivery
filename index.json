@@ -3,7 +3,7 @@
   "channel": "stable",
   "schemaVersion": "1.0",
   "catalogRevision": "2026.03.21.1",
-  "generatedAt": "2026-12-28T03:47:10Z",
+  "generatedAt": "2026-12-29T06:38:14Z",
   "deliveryBaseUrl": "https://nekkk.github.io/mil-manager-delivery/",
   "thumbPackRevision": "2026.03.21.1",
   "thumbPackAssetId": "3886943c00c0f670dd7c500004e92550",
@@ -1509,6 +1509,40 @@
       "assetType": "translation-package",
       "assetId": "d321e4a91a74f5955338f64b7d44d1e8",
       "size": 5419752
+    },
+    {
+      "author": "M.I.L. e Kay",
+      "detailsUrl": "https://miltraducoes.com/",
+      "language": "pt-BR",
+      "id": "dusk-diver-1-kay-mil",
+      "section": "translations",
+      "titleId": "0100B2B00E7AA000",
+      "name": "Dusk Diver",
+      "packageVersion": "1.0.6",
+      "contentTypes": [
+        "translation"
+      ],
+      "downloadUrl": "obf:v1:BR0YXR5bQU4KABVMXg8ZRAcOCUhaGwtKPlE5InlVZwsRQXIZKA0oCw8AZz9YWi4ZMzRhRBgoWwUgKlhHMFM4Pjl5FDlcJyoBMw",
+      "featured": false,
+      "variants": [],
+      "addedAt": "2026-12-29",
+      "updatedAt": "2026-12-29",
+      "summary": "",
+      "tags": [],
+      "thumbnailUrl": "https://nekkk.github.io/mil-manager-delivery/thumbs/dusk-diver-1-kay-mil.png",
+      "iconUrl": "https://img-eshop.cdn.nintendo.net/i/ad94a925b9dd3161044413eee7a9858d7e62a5300426f3fb10199a7df40d9d37.jpg",
+      "coverUrl": "https://img-eshop.cdn.nintendo.net/i/59c6bf45bec060c2b790acad61cbb51785b2824971c70423f9f0c43712a5295c.jpg",
+      "installTarget": "",
+      "introPtBr": "A vibrant anime/action RPG with action-orientated combat in a unique Taipei setting.",
+      "introEnUs": "A vibrant anime/action RPG with action-orientated combat in a unique Taipei setting.",
+      "intro": "A vibrant anime/action RPG with action-orientated combat in a unique Taipei setting.",
+      "summaryPtBr": "",
+      "summaryEnUs": "",
+      "cardUrl": "https://nekkk.github.io/mil-manager-delivery/cards/dusk-diver-1-kay-mil.jpg?v=df75d8e924",
+      "compatibility": {},
+      "assetType": "translation-package",
+      "assetId": "fdbe08cba4b0d74aca439732b93ad1f0",
+      "size": 305303
     },
     {
       "author": "Lucaz Andrade \"BIG BOSS\" Andrade",
@@ -6224,6 +6258,6 @@
       "size": 43697
     }
   ],
-  "thumbPackSha256": "sha256:c5d9efb31c3911288e68266cd4e45a864ca4dfa0c040edc5784d488e696756ca",
-  "thumbPackSize": 4512217
+  "thumbPackSha256": "sha256:9e9a19365f515de25230342bd693a573882df6b510c72cc5b8815593b60a9925",
+  "thumbPackSize": 4544221
 }
