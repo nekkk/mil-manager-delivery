@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-27T11:03:28Z",
+  "generatedAt": "2026-12-30T11:45:03Z",
   "generator": "MILCheatsAggregator",
   "catalogRevision": "2026.03.21.1",
   "deliveryBaseUrl": "https://nekkk.github.io/mil-manager-delivery/",
@@ -8,8 +8,8 @@
   "cheatsPackAssetId": "6af7dd66a917d4b655d9822d1a0fddad",
   "cheatsPackAssetType": "cheat-pack",
   "cheatsPackRelativePath": "delivery/packs/cheats/6a/6af7dd66a917d4b655d9822d1a0fddad.zip",
-  "cheatsPackSha256": "sha256:37d372cf108c73032a694cfa8763c339470abcc501a6f930a8fadc68a07a1d51",
-  "cheatsPackSize": 8726952,
+  "cheatsPackSha256": "sha256:bd738a268d0f0f04a0b491f055c214eee28351bf64a079abbfdb42c17ceedef3",
+  "cheatsPackSize": 8727571,
   "watchedTitleIds": [],
   "titles": [
     {
@@ -9195,8 +9195,8 @@
         "ibnux",
         "titledb"
       ],
-      "buildCount": 16,
-      "cheatCount": 372,
+      "buildCount": 17,
+      "cheatCount": 377,
       "builds": [
         {
           "buildId": "13296B64DFA7A131",
@@ -9219,6 +9219,25 @@
           "relativePath": "delivery/cheats/11/14/1114fdd74a0687c91ebb7b90b00b4b8f.txt",
           "size": 3018,
           "priorityRank": 20
+        },
+        {
+          "buildId": "158C0C7399AABD7B",
+          "assetId": "7b72c82ff163358393f3d71eaf228f06",
+          "assetType": "cheat-build",
+          "categories": [
+            "fps",
+            "graphics"
+          ],
+          "primarySource": "chansey",
+          "sources": [
+            "chansey"
+          ],
+          "contentHash": "sha256:4e8371ddd658f9e3c1e7df08bb0646fd0e6d365232b3a7b0824843aef9aa5b88",
+          "cheatCount": 5,
+          "lineCount": 10,
+          "relativePath": "delivery/cheats/7b/72/7b72c82ff163358393f3d71eaf228f06.txt",
+          "size": 241,
+          "priorityRank": 40
         },
         {
           "buildId": "1CD9216A21737FB4",
