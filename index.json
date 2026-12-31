@@ -3,7 +3,7 @@
   "channel": "stable",
   "schemaVersion": "1.0",
   "catalogRevision": "2026.03.21.1",
-  "generatedAt": "2026-12-31T01:01:21Z",
+  "generatedAt": "2026-12-31T01:09:01Z",
   "deliveryBaseUrl": "https://nekkk.github.io/mil-manager-delivery/",
   "thumbPackRevision": "2026.03.21.1",
   "thumbPackAssetId": "3886943c00c0f670dd7c500004e92550",
@@ -5993,8 +5993,8 @@
       "section": "translations",
       "titleId": "0100BEB01C3BE000",
       "name": "Train Traffic Manager",
-      "introPtBr": "Todos a bordo do expresso do caos e da estratégia!",
-      "introEnUs": "All Aboard the Chaos & Strategy Express!",
+      "introPtBr": "Todos a bordo do expresso do caos e da estratégia!!",
+      "introEnUs": "All Aboard the Chaos & Strategy Express!!",
       "summary": "Train Traffic Manager é o jogo perfeito para quem gosta de estratégia e desafios! E trens! Gerencie o tráfego ferroviário, controle os trens e organize os trilhos para evitar colisões.",
       "summaryPtBr": "Train Traffic Manager é o jogo perfeito para quem gosta de estratégia e desafios! E trens! Gerencie o tráfego ferroviário, controle os trens e organize os trilhos para evitar colisões.",
       "summaryEnUs": "Train Traffic Manager is the perfect game for those who love strategy and challenges! And trains! Manage rail traffic, control the trains, and organize the tracks to avoid collisions.",
@@ -6016,7 +6016,7 @@
       "tags": [],
       "iconUrl": "https://img-eshop.cdn.nintendo.net/i/0de4c686d047736e61337a1cf473d095557f1e5410bfb376571a920e69fbbcd7.jpg",
       "installTarget": "",
-      "intro": "Todos a bordo do expresso do caos e da estratégia!",
+      "intro": "Todos a bordo do expresso do caos e da estratégia!!",
       "cardUrl": "https://nekkk.github.io/mil-manager-delivery/cards/train-traffic-manager-ptbr.jpg?v=bac54bb1f5",
       "assetType": "translation-package",
       "assetId": "0d272fed215e953a2fa9039f9624347c",
@@ -6397,6 +6397,6 @@
       "size": 43697
     }
   ],
-  "thumbPackSha256": "sha256:55af2a8630acfaaa0cef16226d18c1e7aa9f6ed1d44117f42762db0cd1ba587e",
+  "thumbPackSha256": "sha256:c6408e736f692fab32bc6aadbd7ff3ee49d318e1edf9a79fdaeceb95718e8a70",
   "thumbPackSize": 4659236
 }
