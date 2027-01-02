@@ -1,6 +1,6 @@
 {
   "schemaVersion": "1.0",
-  "generatedAt": "2026-12-30T11:45:03Z",
+  "generatedAt": "2027-01-02T11:17:33Z",
   "generator": "MILCheatsAggregator",
   "catalogRevision": "2026.03.21.1",
   "deliveryBaseUrl": "https://nekkk.github.io/mil-manager-delivery/",
@@ -8,7 +8,7 @@
   "cheatsPackAssetId": "6af7dd66a917d4b655d9822d1a0fddad",
   "cheatsPackAssetType": "cheat-pack",
   "cheatsPackRelativePath": "delivery/packs/cheats/6a/6af7dd66a917d4b655d9822d1a0fddad.zip",
-  "cheatsPackSha256": "sha256:bd738a268d0f0f04a0b491f055c214eee28351bf64a079abbfdb42c17ceedef3",
+  "cheatsPackSha256": "sha256:0d2f1ab8b7432c73f6c667d0121b75b4827fa127f53ee4e3215373b70cbeeb7b",
   "cheatsPackSize": 8727571,
   "watchedTitleIds": [],
   "sources": {
